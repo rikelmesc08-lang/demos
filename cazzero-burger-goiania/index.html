@@ -10,7 +10,7 @@
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="base.css?v=2">
+<link rel="stylesheet" href="base.css?v=3">
 <style>
 :root{--f-titulo:"Anton",Impact,sans-serif;--f-texto:"Manrope",system-ui,sans-serif;--fundo:#151110;--tinta:#f7efe6;--cartao:#211a17;--linha:#3a2e28;--destaque:#ff6b1a;--destaque-txt:#ff8a45;--sobre-destaque:#160d08;--topo-bg:rgba(21,17,16,.9);--raio:18px;--brasa:#ffb21a}
 h1,h2,h3{font-family:var(--f-titulo);font-weight:400;text-transform:uppercase;letter-spacing:.01em}
@@ -97,12 +97,15 @@ window.CONFIG = {
 var MOLHOS = ["Ervas", "Barbecue", "Melaço de cana", "Rosê", "Bacon (+R$ 1,00)"];
 window.PRODUTOS = [
   {id:"gaucho", nome:"Gaúcho", cat:"Burgers", preco:44, resumo:"180g bovino, costela desfiada, muçarela, bacon e barbecue.", desc:"Hambúrguer bovino de 180g no pão brioche, costela desfiada, muçarela, bacon, molho barbecue, alface e tomate."},
-  {id:"monster", nome:"Monster", cat:"Burgers", preco:49, selo:"Duplo", resumo:"2 × 180g, duplo bacon, duplo muçarela e barbecue.", desc:"Dois hambúrgueres de 180g, duplo bacon, duplo muçarela, barbecue, alface, tomate, cebola roxa e picles."},
+  {id:"monster", nome:"Monster", cat:"Burgers", preco:49, selo:"Mais pedido", resumo:"2 × 180g, duplo bacon, duplo muçarela e barbecue.", desc:"Dois hambúrgueres de 180g, duplo bacon, duplo muçarela, barbecue, alface, tomate, cebola roxa e picles."},
   {id:"fire-blue", nome:"Fire Blue", cat:"Burgers", preco:43, resumo:"Creme de blue cheese e geleia de bacon flambada.", desc:"Creme de blue cheese, geleia de bacon flambada, hambúrguer de 160g, cebola crispy e rúcula no pão brioche."},
   {id:"catupyralho", nome:"Catupyralho", cat:"Burgers", preco:44, resumo:"180g, bacon, catupiry, molho goiabinha e alho crocante.", desc:"Pão brioche, hambúrguer de 180g, bacon, catupiry, molho goiabinha, rúcula e alho crocante."},
+  {id:"cazzero", nome:"Cazzero", cat:"Burgers", preco:39, selo:"Queridinho da casa", resumo:"180g, cebola caramelizada, muçarela e bacon. Escolha o molho.", desc:"Suavemente agridoce: pão brioche, blend bovino de 180g, cebola caramelizada, muçarela, bacon, alface e tomate. Escolha o molho.", cores:MOLHOS},
   {id:"cangaco", nome:"Cangaço", cat:"Burgers", preco:39, resumo:"180g, queijo coalho, bacon e melaço de cana.", desc:"Pão amanteigado, hambúrguer de 180g, queijo coalho, bacon e melaço de cana."},
   {id:"attack", nome:"Attack", cat:"Burgers", preco:39, resumo:"180g, coalho, bacon, barbecue, agrião e cebola roxa.", desc:"Hambúrguer de 180g no pão brioche, queijo coalho, bacon, barbecue, agrião e cebola roxa."},
   {id:"galo-gordo", nome:"Galo Gordo", cat:"Burgers", preco:38, selo:"Frango", resumo:"Frango 180g, duplo cheddar, bacon e tomate seco.", desc:"Pão australiano, frango de 180g, duplo cheddar, bacon, tomate seco e maionese de bacon."},
+  {id:"franguinho", nome:"Franguinho", cat:"Burgers", preco:39, selo:"Frango", resumo:"Frango 180g, muçarela, bacon e maionese de ervas.", desc:"Pão brioche, hambúrguer de frango de 180g, muçarela, bacon, alface, tomate e maionese de ervas."},
+  {id:"galinha", nome:"Galinha", cat:"Burgers", preco:38, selo:"Frango", resumo:"Frango 180g, rúcula e mostarda no pão australiano.", desc:"Pão australiano, hambúrguer de frango de 180g, rúcula e mostarda. Bacon a pedido."},
   {id:"light", nome:"Light", cat:"Burgers", preco:38, selo:"Frango", resumo:"Frango 180g, duplo cheddar, bacon e maionese de bacon.", desc:"Pão amanteigado, frango de 180g, duplo cheddar, bacon e maionese de bacon."},
   {id:"basicao", nome:"Basicão", cat:"Burgers", preco:33, resumo:"100g, muçarela, bacon e ovo. Escolha o molho.", desc:"Pão brioche, hambúrguer de 100g, muçarela, bacon e ovo. Escolha o molho.", cores:MOLHOS},
   {id:"cheeseburguer", nome:"Cheeseburguer", cat:"Burgers", preco:30, resumo:"100g, duplo cheddar e molho rosê.", desc:"Pão brioche, hambúrguer de 100g, duplo cheddar e molho rosê."},
@@ -139,8 +142,8 @@ window.PRODUTOS = [
 </section>
 
 <div class="faixa-moldura" aria-hidden="true"><div class="faixa-nomes"><div class="faixa-trilho">
-  <span>Gaúcho</span><span>✦</span><span>Monster</span><span>✦</span><span>Fire Blue</span><span>✦</span><span>Catupyralho</span><span>✦</span><span>Cangaço</span><span>✦</span><span>Attack</span><span>✦</span><span>Galo Gordo</span><span>✦</span>
-  <span>Gaúcho</span><span>✦</span><span>Monster</span><span>✦</span><span>Fire Blue</span><span>✦</span><span>Catupyralho</span><span>✦</span><span>Cangaço</span><span>✦</span><span>Attack</span><span>✦</span><span>Galo Gordo</span><span>✦</span>
+  <span>Gaúcho</span><span>✦</span><span>Monster</span><span>✦</span><span>Fire Blue</span><span>✦</span><span>Catupyralho</span><span>✦</span><span>Cazzero</span><span>✦</span><span>Cangaço</span><span>✦</span><span>Attack</span><span>✦</span><span>Galo Gordo</span><span>✦</span>
+  <span>Gaúcho</span><span>✦</span><span>Monster</span><span>✦</span><span>Fire Blue</span><span>✦</span><span>Catupyralho</span><span>✦</span><span>Cazzero</span><span>✦</span><span>Cangaço</span><span>✦</span><span>Attack</span><span>✦</span><span>Galo Gordo</span><span>✦</span>
 </div></div></div>
 
 <section id="cardapio">
@@ -258,7 +261,7 @@ window.PRODUTOS = [
   <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
 </div>
 <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 <script>
 (function () {
   /* contadores animados (data-sem-milhar: sem separador de milhar) */
