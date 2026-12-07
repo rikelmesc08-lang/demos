@@ -161,7 +161,11 @@
     });
     L.push("");
     L.push("Total: " + (tt.t > 0 ? brl(tt.t) : "a consultar") + (tt.consultar && tt.t > 0 ? " + " + tt.consultar + (tt.consultar > 1 ? " itens" : " item") + " a consultar" : ""));
-    $$("[data-campo]").forEach(function (c) { if (c.value) L.push(c.getAttribute("data-campo") + ": " + c.value); });
+    $$("[data-campo]").forEach(function (c) {
+      var v = c.value;
+      if (v && c.type === "date") v = v.split("-").reverse().join("/");
+      if (v) L.push(c.getAttribute("data-campo") + ": " + v);
+    });
     L.push("Nome: " + nome.trim());
     return L.join("\n");
   }
