@@ -13,7 +13,11 @@ p{margin:0 0 1em}
 .wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
 section{padding:clamp(4rem,10vw,7rem) 0}
 .sobre-titulo{font-size:.875rem;letter-spacing:.22em;text-transform:uppercase;color:var(--destaque);font-weight:600;margin-bottom:.8em;display:block}
-.pular{position:absolute;left:-999px}.pular:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.5rem 1rem}
+.pular{position:absolute;left:-999px}.pular:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.5rem 1rem;min-height:44px;display:flex;align-items:center}
+/* alvos de toque de 44 px em links soltos */
+.marca{min-height:44px;display:inline-flex;align-items:center}
+.info-lista a,.nota-cat a,.rodape a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:2px}
+.info-lista li{align-items:center}
 :focus-visible{outline:2px solid var(--destaque);outline-offset:3px}
 
 /* botões */
@@ -33,7 +37,7 @@ section{padding:clamp(4rem,10vw,7rem) 0}
 .topo nav a{text-decoration:none;font-size:.9rem;opacity:.85}
 .topo nav a:hover{opacity:1}
 @media(min-width:860px){.topo nav{display:flex}}
-.icone-btn{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linha);background:var(--cartao);color:var(--tinta);cursor:pointer}
+.icone-btn{position:relative;flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--linha);background:var(--cartao);color:var(--tinta);cursor:pointer}
 .icone-btn svg{width:20px;height:20px}
 .bolinha{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--destaque);color:var(--sobre-destaque);font-size:.875rem;font-weight:700;display:grid;place-items:center}
 

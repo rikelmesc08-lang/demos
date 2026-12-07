@@ -21,12 +21,12 @@
     return "https://wa.me/" + C.whatsapp + (texto ? "?text=" + encodeURIComponent(texto) : "");
   }
   function igLink() { return "https://ig.me/m/" + C.instagram; }
-  $$("[data-contato]").forEach(function (a) {
-    var msg = a.getAttribute("data-msg") || C.msgPadrao || "";
+  function contatos() { $$("[data-contato]").forEach(function (a) {
+    var msg = a.getAttribute("data-msg") || (itens.length ? mensagem() : (C.msgPadrao || ""));
     if (C.whatsapp) { a.href = waLink(msg); }
     else { a.href = igLink(); var l = a.querySelector("[data-rotulo]"); if (l) l.textContent = "Chamar no Instagram"; }
     a.target = "_blank"; a.rel = "noopener";
-  });
+  }); }
   $$("[data-so-sem-whats]").forEach(function (el) { el.hidden = !!C.whatsapp; });
 
   /* ---------- catálogo ---------- */
@@ -142,6 +142,7 @@
     var tot = $("#total");
     if (tot) tot.innerHTML = itens.length ? (tt.t > 0 ? brl(tt.t) : "") + (tt.consultar ? (tt.t > 0 ? " <small>+ " : "<small>") + tt.consultar + (tt.consultar > 1 ? " itens" : " item") + " a consultar</small>" : "") : brl(0);
     var fin = $("#finalizar"); if (fin) fin.disabled = !itens.length;
+    contatos();
   }
   var lista = $("#itens");
   if (lista) lista.addEventListener("click", function (e) {
@@ -166,9 +167,10 @@
       if (v && c.type === "date") v = v.split("-").reverse().join("/");
       if (v) L.push(c.getAttribute("data-campo") + ": " + v);
     });
-    L.push("Nome: " + nome.trim());
+    if (nome.trim()) L.push("Nome: " + nome.trim());
     return L.join("\n");
   }
+  $$("#form-pedido input, #form-pedido select").forEach(function (c) { c.addEventListener("input", contatos); c.addEventListener("change", contatos); });
   var form = $("#form-pedido");
   if (form) form.addEventListener("submit", function (e) {
     e.preventDefault();
