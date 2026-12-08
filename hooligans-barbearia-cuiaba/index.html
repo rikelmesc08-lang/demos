@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Hooligans Barbearia | Cuiabá</title>
+<meta name="description" content="Hooligans Barbearia em Cuiabá/MT, desde 2017. Corte, barba, acabamento a laser e limpeza de pele, com agendamento pelo WhatsApp.">
+<meta name="theme-color" content="#0d0c0a">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{color-scheme:dark;--f-titulo:"Bebas Neue",Impact,sans-serif;--f-texto:"DM Sans",system-ui,sans-serif;--fundo:#0d0c0a;--tinta:#f3ece0;--cartao:#17150f;--linha:#2e2a20;--destaque:#d4a43a;--destaque-txt:#e2b851;--sobre-destaque:#15120a;--topo-bg:rgba(13,12,10,.9);--raio:6px;--ouro:#d4a43a;--ouro2:#f1d48a}
+h1,h2,h3{font-weight:400;letter-spacing:.02em;line-height:.95}
+h2{font-size:clamp(2.6rem,9vw,4.4rem)}
+h2 em,.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--ouro),var(--ouro2) 45%,var(--ouro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sobre-titulo{color:var(--ouro)!important;letter-spacing:.25em}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-size:1.7rem;line-height:1;color:var(--tinta);letter-spacing:.04em}
+.marca img{width:44px;height:44px;border-radius:50%;flex:none;border:1px solid var(--ouro)}
+.topo nav a{color:var(--tinta)}
+/* hero com foto */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;padding:7rem 0 3rem;overflow:hidden;isolation:isolate}
+.hero-foto{position:absolute;inset:0;z-index:-2}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:35% 50%;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,12,10,.55) 0%,rgba(13,12,10,.35) 35%,rgba(13,12,10,.92) 75%,#0d0c0a 100%)}
+.hero h1{font-size:clamp(3.4rem,15vw,8rem);margin:.2rem 0 .8rem}
+.hero h1 .p{display:inline-block;animation:sobe .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sobe{from{opacity:0;transform:translateY(.4em);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.hero .lead{max-width:34rem;font-size:1.05rem;opacity:.9;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.selo-topo{display:inline-flex;gap:.5rem;align-items:center;border:1px solid var(--ouro);color:var(--ouro2);padding:.45rem .9rem;font-size:.875rem;letter-spacing:.12em;text-transform:uppercase}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:32rem}
+.num{border:1px solid var(--linha);background:rgba(23,21,15,.75);padding:.9rem .5rem;text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-size:2.4rem;line-height:1;color:var(--ouro)}
+.num small{display:block;margin-top:.25rem;line-height:1.25;opacity:.85}
+/* faixa dourada */
+.faixa-ouro{background:var(--ouro);color:#15120a;overflow:hidden;padding:.8rem 0;font-family:var(--f-titulo);font-size:1.6rem;letter-spacing:.06em}
+.faixa-ouro .faixa-trilho{gap:2rem;padding-right:2rem;animation-duration:30s;white-space:nowrap}
+.faixa-ouro span::after{content:"✦";margin-left:2rem}
+/* serviços */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.8;margin:0}
+.card{border-radius:var(--raio)}
+.card-img{aspect-ratio:4/5}
+.card .selo{background:var(--ouro);color:#15120a}
+.nota-cat{font-size:.875rem;opacity:.75;margin-top:1.4rem;text-align:center}
+/* galeria */
+.casa{display:grid;gap:.8rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:860px){.casa{grid-template-columns:repeat(4,1fr)}}
+.casa figure{margin:0;overflow:hidden;position:relative;aspect-ratio:3/4}
+.casa figure.largo{grid-column:span 2;aspect-ratio:16/9}
+.casa img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:transform 1.2s,filter .6s}
+.casa figure:hover img{transform:scale(1.06);filter:none}
+.casa figcaption{position:absolute;left:.7rem;bottom:.6rem;font-family:var(--f-titulo);font-size:1.3rem;letter-spacing:.05em;color:var(--ouro2);text-shadow:0 2px 10px #000}
+.fundo-escuro{background:#12110d;border-block:1px solid var(--linha)}
+.nota-google{display:flex;align-items:center;gap:1rem}
+.nota-google b{font-family:var(--f-titulo);font-size:5rem;line-height:.9;color:var(--ouro)}
+.nota-google span{font-size:1rem;opacity:.9}
+.estrelas{color:var(--ouro);letter-spacing:.15em}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+.btn{border-radius:2px;letter-spacing:.04em}
+.btn-cheio{background:var(--ouro);border-color:var(--ouro);color:#15120a}
+.fab-carrinho{background:var(--ouro);color:#15120a}
+@media (prefers-reduced-motion:reduce){.hero-foto img{animation:none}}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "hooligans-barbearia-cuiaba",
+  nome: "Hooligans Barbearia",
+  whatsapp: "556592399407",            // confirmado: teste de link (cabeçalho "Hooligans Barbearia") e botão de WhatsApp do Google Maps (api.whatsapp phone=556592399407)
+  instagram: "hooligansbarbearia",
+  msgPadrao: "Olá, Hooligans! Vim pelo site e quero agendar um horário.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: [],
+  nomeCatalogo: "lista de serviços",
+  intencao: "quero agendar"
+};
+/* Serviços citados no Instagram @hooligansbarbearia (bio, destaques e legendas), conferidos em 08/12/2026. Preço: consultar. */
+window.PRODUTOS = [
+  {id:"corte", nome:"Corte", cat:"Serviço", preco:null, img:"img/atendimento.jpg", selo:"Cortes", resumo:"Corte masculino no seu estilo.", desc:"Corte masculino feito com calma, do jeito que você gosta. Conte a referência na mensagem e a equipe confirma o horário."},
+  {id:"barba", nome:"Barba", cat:"Serviço", preco:null, img:"img/valentim.jpg", resumo:"Barba desenhada e bem acabada.", desc:"Barba aparada, desenhada e finalizada com cuidado."},
+  {id:"barba-laser", nome:"Acabamento a laser", cat:"Serviço", preco:null, resumo:"Desenho da barba mais definido.", desc:"O laser ajuda a deixar o desenho da barba mais definido e o acabamento mais alinhado e duradouro, como mostrado no Instagram da Hooligans."},
+  {id:"limpeza-pele", nome:"Limpeza de pele", cat:"Serviço", preco:null, img:"img/laser.jpg", resumo:"Cuidado e bem-estar para a pele.", desc:"Limpeza de pele masculina: um momento de cuidado, relaxamento e bem-estar."},
+  {id:"dia-do-noivo", nome:"Dia do Noivo", cat:"Serviço", preco:null, img:"img/relogio.jpg", resumo:"Preparação para o grande dia.", desc:"Preparação do noivo para o casamento. Conte a data e quantas pessoas vêm com você, e a equipe monta o atendimento."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#servicos">Pular para os serviços</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">Hooligans</a>
+    <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#casa">A casa</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="hero-foto" aria-hidden="true"><img src="img/atendimento.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="selo-topo">Barbearia · Araés · Cuiabá</span>
+    <h1><span class="p">Faça</span> <span class="p" style="animation-delay:.1s">uma</span> <span class="p" style="animation-delay:.2s">pausa</span> <em><span class="p" style="animation-delay:.32s">por</span> <span class="p" style="animation-delay:.42s">você</span></em></h1>
+    <p class="lead">Desde 2017 aumentando a sua autoestima. Corte, barba, acabamento a laser e limpeza de pele. Escolha o serviço e o dia, e mande o agendamento direto no WhatsApp da Hooligans.</p>
+    <div class="acoes"><a href="#servicos" class="btn btn-cheio">Agendar horário</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Falar no WhatsApp</span></a></div>
+    <div class="numeros">
+      <div class="num revela"><b data-conta="5" data-dec="1">0</b><small>nota no Google</small></div>
+      <div class="num revela" style="--d:100ms"><b data-conta="542">0</b><small>avaliações</small></div>
+      <div class="num revela" style="--d:200ms"><b data-conta="2017" data-sem-milhar>0</b><small>desde</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa-ouro" aria-hidden="true"><div class="faixa-trilho">
+  <span>Corte</span><span>Barba</span><span>Acabamento a laser</span><span>Limpeza de pele</span><span>Dia do noivo</span><span>Corte</span><span>Barba</span><span>Acabamento a laser</span><span>Limpeza de pele</span><span>Dia do noivo</span>
+  <span>Corte</span><span>Barba</span><span>Acabamento a laser</span><span>Limpeza de pele</span><span>Dia do noivo</span><span>Corte</span><span>Barba</span><span>Acabamento a laser</span><span>Limpeza de pele</span><span>Dia do noivo</span>
+</div></div>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Serviços</span><h2>Escolha o seu <em>trato</em></h2></div>
+      <p>Toque no serviço e adicione ao agendamento. No fim, diga o dia, o período e, se quiser, o profissional.</p>
+    </div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">Valores e horários são confirmados pela equipe no WhatsApp.</p>
+  </div>
+</section>
+
+<section id="casa" class="fundo-escuro">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">A casa</span><h2>Clima de <em>Hooligans</em></h2></div><p>Um espaço para fazer uma pausa por você e sair com o visual em dia.</p></div>
+    <div class="casa">
+      <figure class="largo revela"><img src="img/atendimento.jpg" alt="Barbeiro atendendo cliente no salão da Hooligans" loading="lazy"><figcaption>No capricho</figcaption></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/ambiente.jpg" alt="Corredor da Hooligans com relógio de parede antigo" loading="lazy"><figcaption>Ambiente</figcaption></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/valentim.jpg" alt="Barbeiro da equipe Hooligans" loading="lazy"><figcaption>Equipe</figcaption></figure>
+      <figure class="revela"><img src="img/equipe.jpg" alt="Profissional da Hooligans com camisa da casa" loading="lazy"><figcaption>Hooligans</figcaption></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/laser.jpg" alt="Limpeza de pele masculina na Hooligans" loading="lazy"><figcaption>Estética</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem senta na cadeira, volta</span>
+      <div class="nota-google"><b>5,0</b><span><span class="estrelas">★★★★★</span><br>542 avaliações no Google</span></div></div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:0">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Agende e ganhe cashback para o próximo corte</strong>Parte do valor volta para você usar no próximo atendimento.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Bora pra <em>Hooligans</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>R. Ten. Eulálio Guerra, 567<br>Araés, Cuiabá/MT · 78005-510</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Horário de funcionamento</span><span>Consultar no WhatsApp</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(65) 99239-9407</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/hooligansbarbearia/" target="_blank" rel="noopener">@hooligansbarbearia</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=Hooligans+Barbearia+R.+Ten.+Eul%C3%A1lio+Guerra+567+Cuiab%C3%A1" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da Hooligans Barbearia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Hooligans+Barbearia,+R.+Ten.+Eul%C3%A1lio+Guerra,+567,+Cuiab%C3%A1&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>Hooligans Barbearia</strong> · Cuiabá/MT</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do serviço">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Seu agendamento">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Seu agendamento</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Dia</span><input type="date" data-campo="Dia"></label>
+      <label class="campo"><span>Período</span><select data-campo="Período"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
+      <label class="campo"><span>Profissional (opcional)</span><input data-campo="Profissional" autocomplete="off" placeholder="Se tiver preferência"></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar agendamento no WhatsApp</button>
+      <p class="nota">O horário e o valor são confirmados pela equipe. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Bora marcar o seu horário? <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null, sem = el.hasAttribute("data-sem-milhar");
+      var fmt = function (v) { return sem ? String(Math.round(v)) : v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>

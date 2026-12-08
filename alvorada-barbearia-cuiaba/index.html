@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Barbearia Alvorada | Jardim Alvorada, Cuiabá</title>
+<meta name="description" content="Barbearia Alvorada, com Ivan, o Barba, no Jardim Alvorada em Cuiabá/MT. Barba, cabelo e bigode com agendamento pelo WhatsApp.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{color-scheme:dark;--f-titulo:"Alfa Slab One",Georgia,serif;--f-texto:"Archivo",system-ui,sans-serif;--fundo:#111111;--tinta:#f2efe9;--cartao:#1b1b1b;--linha:#2f2f2f;--destaque:#d63a2f;--destaque-txt:#ff6b5e;--sobre-destaque:#fff;--topo-bg:rgba(17,17,17,.92);--raio:14px;--azul:#2d5fb5;--creme:#f2efe9}
+h1,h2,h3{font-weight:400;line-height:1.02}
+h2 em,.hero h1 em{font-style:normal;color:var(--destaque-txt)}
+.sobre-titulo{color:#9db7ff!important}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-size:1.15rem;line-height:1.05;color:var(--tinta)}
+.marca img{width:44px;height:44px;border-radius:50%;flex:none;border:2px solid var(--creme)}
+.marca small{display:block;font-family:var(--f-texto);font-weight:600;font-size:.875rem;opacity:.7;letter-spacing:.12em;text-transform:uppercase}
+/* poste de barbeiro */
+.poste{height:14px;background:repeating-linear-gradient(-45deg,var(--destaque) 0 18px,var(--creme) 18px 36px,var(--azul) 36px 54px,var(--creme) 54px 72px);background-size:102px 14px;animation:gira 2.2s linear infinite}
+@keyframes gira{to{background-position:102px 0}}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:6.5rem 0 3rem;position:relative;overflow:hidden;background:radial-gradient(70% 50% at 100% 0%,rgba(45,95,181,.28),transparent 60%),radial-gradient(60% 50% at 0% 100%,rgba(214,58,47,.22),transparent 60%),var(--fundo)}
+.hero-grade{display:grid;gap:2.4rem;align-items:center}
+@media(min-width:960px){.hero-grade{grid-template-columns:1.05fr 1fr}}
+.hero h1{font-size:clamp(2.6rem,10vw,5rem);margin:.4rem 0 1rem}
+.hero h1 .p{display:inline-block;animation:carimbo .7s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes carimbo{from{opacity:0;transform:scale(1.4) rotate(-4deg)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.05rem;max-width:32rem;opacity:.9;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.selo-topo{display:inline-flex;align-items:center;gap:.5rem;background:var(--creme);color:#111;border-radius:999px;padding:.45rem 1rem;font-size:.875rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.escudo{position:relative;max-width:460px;margin-inline:auto;width:100%;aspect-ratio:1}
+.escudo .moldura{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:8px solid var(--creme);box-shadow:0 0 0 8px var(--destaque),0 0 0 16px var(--azul),0 40px 70px -30px #000}
+.escudo .moldura img{width:100%;height:100%;object-fit:cover}
+.escudo .logo-giro{position:absolute;width:34%;right:-2%;bottom:-2%;border-radius:50%;border:5px solid var(--creme);animation:roda 14s linear infinite}
+@keyframes roda{to{transform:rotate(360deg)}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:30rem}
+.num{background:var(--cartao);border:1px solid var(--linha);border-radius:14px;padding:.9rem .5rem;text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-size:1.9rem;line-height:1;color:var(--creme)}
+.num small{display:block;margin-top:.3rem;line-height:1.25;opacity:.85}
+/* serviços */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.85;margin:0}
+.card-img{aspect-ratio:1}
+.card .selo{background:var(--azul);color:#fff}
+.nota-cat{font-size:.875rem;opacity:.8;margin-top:1.4rem;text-align:center}
+/* ivan */
+.ivan{padding:clamp(3rem,8vw,5rem) 0}
+.ivan-caixa{display:grid;border-radius:24px;overflow:hidden;background:var(--creme);color:#111}
+@media(min-width:860px){.ivan-caixa{grid-template-columns:1fr 1.1fr}}
+.ivan-caixa img{width:100%;height:100%;object-fit:cover;max-height:520px}
+.ivan-txt{padding:clamp(1.8rem,5vw,3.5rem)}
+.ivan-txt .sobre-titulo{color:var(--azul)!important}
+.ivan-txt h2 em{color:var(--destaque)}
+.ivan-txt .btn{color:#111;border-color:#111}
+.ivan-txt .btn-cheio{background:#111;color:var(--creme)}
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(min-width:860px){.galeria{grid-template-columns:repeat(4,1fr)}}
+.galeria figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:3/4;border:3px solid var(--creme)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.galeria figure:hover img{transform:scale(1.06)}
+.nota-google{display:flex;align-items:center;gap:1rem}
+.nota-google b{font-family:var(--f-titulo);font-size:4rem;line-height:1;color:var(--creme)}
+.nota-google span{font-size:1rem}
+.estrelas{color:#f2c94c;letter-spacing:.12em}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0}
+.btn-cheio{background:var(--destaque);border-color:var(--destaque);color:#fff}
+.fab-carrinho{background:var(--destaque);color:#fff}
+@media (prefers-reduced-motion:reduce){.poste,.escudo .logo-giro{animation:none}}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "alvorada-barbearia-cuiaba",
+  nome: "Barbearia Alvorada",
+  whatsapp: "5565981221930",           // confirmado: teste de link (+55 65 8122-1930), link wa.me da bio do Instagram e telefone do Google Maps (65) 98122-1930
+  instagram: "barbearia_alvorada_",
+  msgPadrao: "Olá, Barbearia Alvorada! Vim pelo site e quero agendar um horário.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: [],
+  nomeCatalogo: "lista de serviços",
+  intencao: "quero agendar"
+};
+/* Serviços da bio do Instagram @barbearia_alvorada_: "Profissional em barba, cabelo e bigode". Preço: consultar. */
+window.PRODUTOS = [
+  {id:"cabelo", nome:"Corte de cabelo", cat:"Serviço", preco:null, img:"img/corte.jpg", selo:"Cabelo", resumo:"Corte com estilo e qualidade.", desc:"Corte de cabelo com estilo e qualidade, feito pelo Ivan. Conte a referência que você quer na mensagem."},
+  {id:"barba", nome:"Barba", cat:"Serviço", preco:null, img:"img/barbeiro.jpg", selo:"Barba", resumo:"Barba feita e bem desenhada.", desc:"Barba aparada, desenhada e finalizada por quem é profissional em barba."},
+  {id:"bigode", nome:"Bigode", cat:"Serviço", preco:null, resumo:"Acabamento no bigode.", desc:"Acerto e acabamento do bigode, para completar o visual."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#servicos">Pular para os serviços</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44"><span>Alvorada<small>Barbearia</small></span></a>
+    <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#ivan">O barbeiro</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grade">
+    <div>
+      <span class="selo-topo">✂ Jardim Alvorada · Cuiabá</span>
+      <h1><span class="p">Barba,</span> <span class="p" style="animation-delay:.12s">cabelo</span> <em><span class="p" style="animation-delay:.24s">e</span> <span class="p" style="animation-delay:.34s">bigode</span></em></h1>
+      <p class="lead">Estilo e qualidade com Ivan, o Barba. Escolha o serviço, o dia e o período, e mande o agendamento direto no WhatsApp da Barbearia Alvorada.</p>
+      <div class="acoes"><a href="#servicos" class="btn btn-cheio">Agendar horário</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Falar no WhatsApp</span></a></div>
+      <div class="numeros">
+        <div class="num revela"><b data-conta="5" data-dec="1">0</b><small>nota no Google</small></div>
+        <div class="num revela" style="--d:100ms"><b data-conta="1026">0</b><small>avaliações</small></div>
+        <div class="num revela" style="--d:200ms"><b data-conta="3">0</b><small>serviços</small></div>
+      </div>
+    </div>
+    <div class="escudo" aria-hidden="true">
+      <div class="moldura"><img src="img/barbeiro.jpg" alt="" fetchpriority="high"></div>
+      <img class="logo-giro" src="img/logo.jpg" alt="">
+    </div>
+  </div>
+</section>
+<div class="poste" aria-hidden="true"></div>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Serviços</span><h2>O que vai ser <em>hoje?</em></h2></div>
+      <p>Toque no serviço e adicione ao agendamento. No fim, diga o dia e o período que prefere.</p>
+    </div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">Valores e horários são confirmados pelo Ivan no WhatsApp.</p>
+  </div>
+</section>
+
+<section class="ivan" id="ivan">
+  <div class="wrap"><div class="ivan-caixa revela">
+    <img src="img/loja.jpg" alt="Interior da Barbearia Alvorada, com quadros e placas nas paredes" loading="lazy">
+    <div class="ivan-txt">
+      <span class="sobre-titulo">O barbeiro</span>
+      <h2>Ivan, <em>o Barba</em></h2>
+      <p>Profissional em barba, cabelo e bigode. Estilo e qualidade em cada atendimento.</p>
+      <div class="acoes"><a class="btn btn-cheio" data-contato data-msg="Olá, Ivan! Vim pelo site da Barbearia Alvorada e quero agendar um horário."><span data-rotulo>Agendar com o Ivan</span></a></div>
+    </div>
+  </div></div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">Na cadeira</span><h2>Do jeito <em>Alvorada</em></h2></div></div>
+    <div class="galeria">
+      <figure class="revela"><img src="img/resultado.jpg" alt="Corte com degradê e luzes, visto de trás" loading="lazy"></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/ambiente.jpg" alt="Cliente na cadeira, de costas, no salão da Alvorada" loading="lazy"></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/fachada.jpg" alt="Fachada da Barbearia Alvorada com o escudo da marca e uma moto" loading="lazy"></figure>
+      <figure class="revela" style="--d:240ms"><img src="img/corte.jpg" alt="Cliente de costas na cadeira com capa listrada" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem senta, volta</span>
+      <div class="nota-google"><b>5,0</b><span><span class="estrelas">★★★★★</span><br>1.026 avaliações no Google</span></div></div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:0">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Agende e ganhe cashback para o próximo corte</strong>Parte do valor volta para você usar no próximo atendimento.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Passa na <em>Alvorada</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Rua Juazeiro, 194<br>Jardim Alvorada, Cuiabá/MT · 78048-490</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Horário de funcionamento</span><span>Consultar no WhatsApp</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(65) 98122-1930</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/barbearia_alvorada_/" target="_blank" rel="noopener">@barbearia_alvorada_</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=Barbearia+Alvorada+Rua+Juazeiro+194+Cuiab%C3%A1" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da Barbearia Alvorada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Alvorada+Barber+Shop,+R.+Juazeiro,+194,+Cuiab%C3%A1&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>Barbearia Alvorada</strong> · Cuiabá/MT</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do serviço">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Seu agendamento">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Seu agendamento</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Dia</span><input type="date" data-campo="Dia"></label>
+      <label class="campo"><span>Período</span><select data-campo="Período"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar agendamento no WhatsApp</button>
+      <p class="nota">O horário e o valor são confirmados no WhatsApp. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Bora dar um trato no visual? <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null;
+      var fmt = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
