@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Sweet Catarina | Bolos e doces festivos em Florianópolis</title>
+<meta name="description" content="Sweet Catarina, bolos e doces festivos sob encomenda no Canto, Florianópolis/SC. Bolos decorados, bentô cakes, docinhos e macarons, com encomenda pelo WhatsApp.">
+<meta name="theme-color" content="#f6f0ea">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{--f-titulo:"Cormorant Garamond",Georgia,serif;--f-texto:"Jost",system-ui,sans-serif;--fundo:#f6f0ea;--tinta:#3e302a;--cartao:#fffdfa;--linha:#e6d9cd;--destaque:#7a645a;--destaque-txt:#6e584e;--sobre-destaque:#fff;--topo-bg:rgba(246,240,234,.92);--raio:4px;--dourado:#b8925a;--taupe-claro:#ede3d9}
+h1,h2,h3{font-weight:500}
+h2{font-size:clamp(2.3rem,7.5vw,3.6rem);line-height:1.02}
+h2 em,.hero h1 em{font-style:italic;color:var(--dourado)}
+.btn{border-radius:2px;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem}
+.sobre-titulo{letter-spacing:.22em}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-size:1.3rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.marca img{width:44px;height:44px;flex:none}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:6.5rem 0 3rem;overflow:hidden}
+.hero-grade{display:grid;gap:2.4rem;align-items:center}
+@media(min-width:960px){.hero-grade{grid-template-columns:1fr 1fr}}
+.hero h1{font-size:clamp(3rem,11vw,5.6rem);line-height:.98;letter-spacing:-.01em}
+.hero h1 .p{display:inline-block;animation:sobe 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sobe{from{opacity:0;transform:translateY(.45em)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.05rem;max-width:31rem;opacity:.85;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.linha-ouro{display:flex;align-items:center;gap:.8rem;font-size:.875rem;letter-spacing:.2em;text-transform:uppercase;color:var(--destaque-txt);margin-bottom:1.2rem}
+.linha-ouro::before{content:"";width:42px;height:1px;background:var(--dourado)}
+.arco{position:relative;max-width:460px;width:100%;margin-inline:auto}
+.arco figure{margin:0;border-radius:999px 999px 4px 4px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 40px 70px -40px rgba(62,48,42,.6)}
+.arco img{width:100%;height:100%;object-fit:cover;animation:zoom 16s ease-out both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.arco .mini{position:absolute;width:42%;aspect-ratio:1;left:-6%;bottom:-6%;border-radius:50%;border:6px solid var(--fundo);box-shadow:0 20px 40px -20px rgba(62,48,42,.6);animation:flutua 7s ease-in-out infinite}
+@keyframes flutua{50%{translate:0 -10px}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:30rem;border-top:1px solid var(--linha);padding-top:1.2rem}
+.num{text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-size:2.4rem;font-weight:600;line-height:1;color:var(--destaque-txt)}
+.num small{display:block;margin-top:.3rem;line-height:1.25}
+/* faixa */
+.faixa-palavras{background:var(--destaque);color:#fff;overflow:hidden;padding:.9rem 0}
+.faixa-palavras .faixa-trilho{gap:2rem;padding-right:2rem;animation-duration:38s}
+.faixa-palavras span{font-family:var(--f-titulo);font-style:italic;font-size:1.5rem;white-space:nowrap}
+.faixa-palavras span.ponto{font-style:normal;color:#e3c99a}
+/* cardápio */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.8;margin:0}
+#grade{grid-template-columns:1fr 1fr}
+@media(min-width:900px){#grade{grid-template-columns:repeat(4,1fr)}}
+.card{border-radius:4px}
+.card-img{aspect-ratio:4/5}
+.card h3{font-family:var(--f-titulo);font-size:1.45rem;font-weight:600;line-height:1.05}
+.folha-img img{aspect-ratio:4/5;object-fit:cover}
+.nota-cat{font-size:.875rem;opacity:.75;margin-top:1.4rem;text-align:center}
+/* como encomendar */
+.fundo-taupe{background:var(--taupe-claro)}
+.passos{display:grid;gap:1rem;counter-reset:p;margin-top:1.6rem}
+@media(min-width:860px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo{background:var(--cartao);border:1px solid var(--linha);padding:1.4rem 1.3rem}
+.passo::before{counter-increment:p;content:"0" counter(p);display:block;font-family:var(--f-titulo);font-size:2.4rem;font-weight:600;color:var(--dourado);line-height:1;margin-bottom:.6rem}
+.passo h3{font-size:1.5rem;margin:0 0 .3rem}
+.passo p{margin:0;opacity:.82}
+.canais{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(min-width:860px){.galeria{grid-template-columns:2fr 1fr 1fr}}
+.galeria figure{margin:0;overflow:hidden;aspect-ratio:3/4;background:var(--linha)}
+.galeria figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+@media(min-width:860px){.galeria figure:first-child{grid-column:auto;aspect-ratio:auto}}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.galeria figure:hover img{transform:scale(1.05)}
+.nota-google{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem}
+.nota-google b{font-family:var(--f-titulo);font-size:3.6rem;font-weight:600;line-height:1;color:var(--destaque-txt)}
+.nota-google span{font-size:.9rem;opacity:.85}
+.estrelas{color:var(--dourado)}
+.mapa{overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0;filter:sepia(.15)}
+.fab-carrinho{background:var(--destaque);color:#fff}
+@media (prefers-reduced-motion:reduce){.arco img,.arco .mini{animation:none}}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "sweet-catarina-florianopolis",
+  nome: "Sweet Catarina",
+  whatsapp: "5521965614224",           // confirmado: botão WhatsApp do Linktree oficial (wa.me/5521965614224), mesmo número do Google Maps (21) 96561-4224
+  instagram: "sweetcatarina.sc",
+  intencao: "quero fazer esta encomenda",
+  msgPadrao: "Olá, Sweet Catarina! Vim pelo site e quero fazer uma encomenda.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: ["Bolos", "Docinhos", "Macarons"],
+  nomeCatalogo: "cardápio",
+  rotuloTamanho: "Pacote",
+  rotuloCor: "Opção"
+};
+/* Itens e descrições do cardápio oficial no Goomer (sweet-catarina.goomer.app), conferidos em 08/12/2026.
+   Fotos: as do próprio cardápio oficial. Preço: "Consultar" (regra desta leva). */
+var PCT = ["6 docinhos", "25 docinhos", "50 docinhos", "100 docinhos"], UN = ["25 unidades", "50 unidades", "100 unidades"];
+window.PRODUTOS = [
+  {id:"bolo-decorado", nome:"Bolo decorado", cat:"Bolos", preco:null, img:"img/p-bolo-decorado.jpg", selo:"Buttercream", resumo:"Coberto com buttercream de baunilha.", desc:"Bolos decorados, cobertos com o buttercream de baunilha da casa. Decorações básicas: estêncil, texturas simples, escrita, camadas coloridas nas laterais e efeito de pintura. Conte o tema, a data e o número de convidados."},
+  {id:"bolo-especial", nome:"Bolo decorado com sabores especiais", cat:"Bolos", preco:null, img:"img/p-bolo-especial.jpg", resumo:"Sabores especiais para uma ocasião especial.", desc:"Bolos decorados com sabores especiais, para uma ocasião especial. Sabores e decoração combinados no WhatsApp."},
+  {id:"bento", nome:"Bentô cake", cat:"Bolos", preco:null, img:"img/p-bento.jpg", selo:"10 cm", resumo:"Monte o seu: massa, recheio e decoração.", desc:"Monte o seu bentô: escolha o sabor da massa, o recheio e a decoração. Tamanho: 10 cm. Peso aproximado: 300 g. Diga a frase ou o desenho nas observações."},
+  {id:"smash", nome:"Smash the cake", cat:"Bolos", preco:null, img:"img/p-smash.jpg", resumo:"Bolinho sem adição de açúcar, para o bebê se lambuzar.", desc:"Bolinho sem adição de açúcar, feito para o seu bebê se lambuzar. Massa e recheio à base de banana, aveia, cacau, farinha de trigo, ovos, óleo e fermento. Cobertura de nata batida. Corante opcional. Só espatulado rústico."},
+  {id:"docinhos-tradicionais", nome:"Docinhos tradicionais", cat:"Docinhos", preco:null, img:"img/p-docinhos.jpg", tamanhos:PCT, resumo:"Ao leite, meio amargo, branco, brûlée, limão siciliano e beijinho.", desc:"Sabores: ao leite, meio amargo, branco, brûlée, limão siciliano e beijinho. 25 e 50 docinhos: 2 sabores; 100 docinhos: 4 sabores; 6 docinhos conforme a disponibilidade do dia. Diga os sabores nas observações. Forminha marrom padrão, cerca de 18 g cada."},
+  {id:"docinhos-especiais", nome:"Docinhos especiais", cat:"Docinhos", preco:null, img:"img/p-docinhos-especiais.jpg", tamanhos:PCT, resumo:"Caramelo com flor de sal, cajuzinho, Ferrero e mais.", desc:"Sabores: caramelo com flor de sal, cajuzinho, casadinho, Ferrero, amora brûlée, Ninho com Nutella e romeu e julieta. 25 e 50 docinhos: 2 sabores; 100 docinhos: 4 sabores; 6 docinhos conforme a disponibilidade do dia. Diga os sabores nas observações."},
+  {id:"pistache", nome:"Docinho de pistache", cat:"Docinhos", preco:null, img:"img/p-pistache.jpg", tamanhos:UN, resumo:"Brigadeiro de pistache enrolado em pistache.", desc:"Brigadeiro feito com pasta de pistache 100% artesanal, enrolado em pistache triturado."},
+  {id:"bombom-morango", nome:"Bombom de morango", cat:"Docinhos", preco:null, img:"img/p-bombom-morango.jpg", tamanhos:UN, resumo:"Morango fresco, brigadeiro branco e chocolate meio amargo.", desc:"Morango fresco envolto em brigadeiro branco e banhado em chocolate nobre meio amargo."},
+  {id:"trufa-morango", nome:"Trufa de morango", cat:"Docinhos", preco:null, img:"img/p-trufa-morango.jpg", tamanhos:UN, resumo:"Morango fresco banhado em chocolate meio amargo.", desc:"Morango fresco envolto em brigadeiro branco e banhado em chocolate nobre meio amargo."},
+  {id:"caixinha", nome:"Caixinha degustação", cat:"Docinhos", preco:null, img:"img/p-caixinha.jpg", selo:"Para presentear", resumo:"25 docinhos sortidos.", desc:"Caixa com 25 docinhos sortidos, com todos os sabores tradicionais e especiais do cardápio."},
+  {id:"macarons", nome:"Macarons", cat:"Macarons", preco:null, img:"img/p-macarons.jpg", resumo:"Também para lembrancinhas.", desc:"Doce fino à base de merengue e farinha de amêndoas. Cor natural ou colorido, com recheios diversos. Enfeitam a decoração de qualquer evento e também podem ser feitos para lembrancinha."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#cardapio">Pular para o cardápio</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">Sweet Catarina</a>
+    <nav aria-label="Seções"><a href="#cardapio">Cardápio</a><a href="#encomendar">Encomendar</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir encomenda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grade">
+    <div>
+      <span class="linha-ouro">Canto · Florianópolis</span>
+      <h1><span class="p">Doces</span> <span class="p" style="animation-delay:.12s">para</span> <em><span class="p" style="animation-delay:.26s">celebrar</span></em></h1>
+      <p class="lead">Bolos e doces festivos sob encomenda. Escolha os itens, diga para quando é e envie a encomenda direto no WhatsApp da Sweet Catarina.</p>
+      <div class="acoes"><a href="#cardapio" class="btn btn-cheio">Ver cardápio</a><a class="btn" data-contato><span data-rotulo>Encomendar no WhatsApp</span></a></div>
+      <div class="numeros">
+        <div class="num revela"><b data-conta="5" data-dec="1">0</b><small>nota no Google</small></div>
+        <div class="num revela" style="--d:100ms"><b data-conta="317">0</b><small>avaliações</small></div>
+        <div class="num revela" style="--d:200ms"><b data-conta="11">0</b><small>delícias no cardápio</small></div>
+      </div>
+    </div>
+    <div class="arco" aria-hidden="true">
+      <figure><img src="img/loja-03.jpg" alt="" fetchpriority="high"></figure>
+      <img class="mini" src="img/p-bombom-morango.jpg" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="faixa-palavras" aria-hidden="true"><div class="faixa-trilho">
+  <span>Bolos decorados</span><span class="ponto">✦</span><span>Bentô cakes</span><span class="ponto">✦</span><span>Docinhos</span><span class="ponto">✦</span><span>Bombons de morango</span><span class="ponto">✦</span><span>Macarons</span><span class="ponto">✦</span><span>Smash the cake</span><span class="ponto">✦</span>
+  <span>Bolos decorados</span><span class="ponto">✦</span><span>Bentô cakes</span><span class="ponto">✦</span><span>Docinhos</span><span class="ponto">✦</span><span>Bombons de morango</span><span class="ponto">✦</span><span>Macarons</span><span class="ponto">✦</span><span>Smash the cake</span><span class="ponto">✦</span>
+</div></div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Cardápio de encomendas</span><h2>Para o seu <em>evento</em></h2></div>
+      <p>Toque no item, escolha o pacote e a quantidade e monte a encomenda. A Sweet Catarina confirma a disponibilidade da data e os valores no WhatsApp.</p>
+    </div>
+    <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar por categoria"></div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">Itens do cardápio oficial da loja. Valores, sabores e disponibilidade são confirmados no WhatsApp.</p>
+  </div>
+</section>
+
+<section id="encomendar" class="fundo-taupe">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Como encomendar</span><h2>Do seu <em>jeitinho</em></h2></div>
+    <div class="passos">
+      <div class="passo revela"><h3>Escolha</h3><p>Adicione à encomenda os bolos e doces do cardápio.</p></div>
+      <div class="passo revela" style="--d:100ms"><h3>Diga a data</h3><p>Informe para quando é e se vai retirar ou receber.</p></div>
+      <div class="passo revela" style="--d:200ms"><h3>Confirme no WhatsApp</h3><p>A loja confirma a disponibilidade da data e combina os detalhes com você.</p></div>
+    </div>
+    <div class="canais revela">
+      <a class="btn" href="https://accon.ai/sweetcatarina" target="_blank" rel="noopener">Delivery próprio</a>
+      <a class="btn" href="http://sweet-catarina.goomer.app/" target="_blank" rel="noopener">Cardápio no Goomer</a>
+      <a class="btn" href="https://www.ifood.com.br/delivery/florianopolis-sc/sweet-catarina-canto/537a703f-8875-4edf-848b-b0d98f0a7ee8" target="_blank" rel="noopener">Pedir no iFood</a>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">Feito para celebrar</span><h2>Um doce <em>momento</em></h2></div><p>Bolos com buttercream, frutas frescas e decoração pintada.</p></div>
+    <div class="galeria">
+      <figure class="revela"><img src="img/loja-01.jpg" alt="Fatia de bolo com recheio de frutas vermelhas" loading="lazy"></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/loja-04.jpg" alt="Bolo com frutas vermelhas e calda" loading="lazy"></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/p-bolo-especial.jpg" alt="Bolos decorados com flores pintadas" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="fundo-taupe">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">No Google</span>
+      <div class="nota-google"><b>5,0</b><span><span class="estrelas">★★★★★</span><br>317 avaliações no Google</span></div>
+      <p style="max-width:32rem;opacity:.85;margin:0">Nota média no perfil da loja no Google Maps.</p></div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:3rem">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Programa de cashback</strong>Volte e ganhe desconto na próxima compra.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Passe na <em>loja</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>R. Olavo Bilac, 31, loja 5<br>Canto, Florianópolis/SC · 88070-820</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Horário de funcionamento</span><span>Consultar no WhatsApp</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(21) 96561-4224</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/sweetcatarina.sc/" target="_blank" rel="noopener">@sweetcatarina.sc</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=Sweet+Catarina+R.+Olavo+Bilac+31+Canto+Florian%C3%B3polis" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da Sweet Catarina" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sweet+Catarina,+R.+Olavo+Bilac,+31,+Canto,+Florian%C3%B3polis&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>Sweet Catarina</strong> · Bolos e doces · Florianópolis/SC</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do item">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Sua encomenda">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Sua encomenda</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Para quando?</span><input type="date" data-campo="Para quando"></label>
+      <label class="campo"><span>Receber como</span><select data-campo="Receber como"><option>Retirar na loja</option><option>Entrega (combinar)</option></select></label>
+      <label class="campo"><span>Observações</span><input data-campo="Observações" placeholder="Sabores, tema, frase do bentô"></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar encomenda no WhatsApp</button>
+      <p class="nota">A loja confirma a data e os valores no WhatsApp. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Monte a sua encomenda e envie no WhatsApp. <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir encomenda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null;
+      var fmt = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
