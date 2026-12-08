@@ -114,7 +114,7 @@ section{padding:clamp(4rem,10vw,7rem) 0}
 .total-linha small{font-weight:500;font-size:.875rem;opacity:.7}
 .campo{display:block;margin-bottom:.7rem}
 .campo span{display:block;font-size:.875rem;font-weight:600;margin-bottom:.25rem}
-.campo input,.campo select,.campo textarea{width:100%;padding:.75em .9em;border-radius:12px;border:1.5px solid var(--linha);background:var(--fundo);color:var(--tinta);font:16px var(--f-texto)}
+.campo input,.campo select,.campo textarea{width:100%;min-height:48px;padding:.75em .9em;border-radius:12px;border:1.5px solid var(--linha);background:var(--fundo);color:var(--tinta);font:16px var(--f-texto)}
 .campo input.erro{border-color:#c0392b}
 .nota{font-size:.875rem;opacity:.65;margin:.6rem 0 0;text-align:center}
 
