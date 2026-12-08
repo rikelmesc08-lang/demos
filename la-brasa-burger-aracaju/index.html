@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>La Brasa Burger | Hamburgueria na Orla de Atalaia, Aracaju</title>
+<meta name="description" content="La Brasa Burger, hamburgueria na Av. Rotary, Atalaia, Aracaju/SE. Burger de respeito, gigante e saboroso, Espaço Kids grátis e pedido pelo WhatsApp.">
+<meta name="theme-color" content="#111">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{--f-titulo:"Lilita One",Impact,sans-serif;--f-texto:"Nunito Sans",system-ui,sans-serif;--fundo:#111;--tinta:#fff8ef;--cartao:#1c1a19;--linha:#33302d;--destaque:#e01e26;--destaque-txt:#ff4d53;--sobre-destaque:#fff;--topo-bg:rgba(17,17,17,.9);--raio:20px;--amarelo:#ffc21a}
+h1,h2,h3{font-family:var(--f-titulo);font-weight:400;letter-spacing:.01em}
+h2{font-size:clamp(2.2rem,7.5vw,3.4rem);line-height:1}
+h2 em,.hero h1 em{font-style:normal;color:var(--amarelo)}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-size:1.5rem;line-height:1}
+.marca img{width:44px;height:44px;border-radius:50%;flex:none}
+/* xadrez da marca */
+.xadrez{height:22px;background:conic-gradient(var(--destaque) 25%,#fff 0 50%,var(--destaque) 0 75%,#fff 0) 0 0/22px 22px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;padding:7rem 0 3rem;overflow:hidden;isolation:isolate}
+.hero-fundo{position:absolute;inset:0;z-index:-1}
+.hero-fundo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:zoom 14s ease-out both}
+.hero-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.55) 0%,rgba(17,17,17,.15) 30%,rgba(17,17,17,.9) 72%,var(--fundo) 100%)}
+@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hero h1{font-size:clamp(3rem,14vw,7.5rem);line-height:.95;margin-bottom:.35em;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.hero h1 .p{display:inline-block;animation:pula .9s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pula{from{opacity:0;transform:translateY(.7em) scale(.9)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.1rem;max-width:32rem;opacity:.92;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.chama{display:inline-flex;align-items:center;gap:.5rem;background:var(--destaque);color:#fff;border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:800;margin-bottom:1rem}
+.chama svg{width:18px;height:18px;flex:none;animation:tremula 1.2s ease-in-out infinite alternate}
+@keyframes tremula{to{transform:scale(1.15) rotate(-6deg)}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:32rem}
+.num{background:rgba(28,26,25,.88);border:1px solid var(--linha);border-radius:16px;padding:.9rem .6rem;text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-weight:400;font-size:2.1rem;line-height:1;color:var(--amarelo)}
+.num small{display:block;margin-top:.35rem;line-height:1.25;opacity:.85}
+/* faixa */
+.faixa-frases{background:var(--amarelo);color:#111;overflow:hidden;padding:.8rem 0}
+.faixa-frases .faixa-trilho{gap:2rem;padding-right:2rem;animation-duration:30s}
+.faixa-frases span{font-family:var(--f-titulo);font-size:1.5rem;white-space:nowrap}
+/* cardápio */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:28rem;opacity:.8;margin:0}
+#grade{grid-template-columns:1fr 1fr}
+@media(min-width:900px){#grade{grid-template-columns:repeat(4,1fr)}}
+.card-img{aspect-ratio:4/5}
+.card h3{font-family:var(--f-titulo);font-weight:400;font-size:1.4rem;line-height:1.05}
+.card.sem-img{border-top:5px solid var(--destaque)}
+.card.sem-img .selo{background:var(--amarelo);color:#111}
+.folha-img img{aspect-ratio:4/5;object-fit:cover}
+.nota-cat{font-size:.875rem;opacity:.75;margin-top:1.4rem;text-align:center}
+.pedir-online{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-top:1.6rem;background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);padding:1.2rem 1.3rem}
+.pedir-online p{margin:0;max-width:30rem}
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(min-width:860px){.galeria{grid-template-columns:repeat(4,1fr)}}
+.galeria figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--cartao)}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.galeria figure:hover img{transform:scale(1.06) rotate(-1deg)}
+/* a casa */
+.fundo-cartao{background:#181615}
+.duas{display:grid;gap:1.5rem}
+@media(min-width:860px){.duas{grid-template-columns:1.1fr 1fr;align-items:center}}
+.foto-casa{margin:0;border-radius:24px;overflow:hidden;border:4px solid var(--destaque)}
+.foto-casa img{width:100%;display:block}
+.vantagens{display:grid;gap:.7rem;margin:1.2rem 0 1.6rem}
+.vantagens div{display:flex;gap:.8rem;align-items:center;background:var(--cartao);border:1px solid var(--linha);border-radius:16px;padding:.8rem 1rem}
+.vantagens b{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:var(--destaque);font-size:1.2rem}
+.nota-google{display:flex;align-items:center;gap:.8rem;margin-bottom:1.6rem}
+.nota-google b{font-family:var(--f-titulo);font-weight:400;font-size:3.4rem;line-height:1;color:var(--amarelo)}
+.nota-google span{font-size:.9rem;opacity:.85}
+.estrelas{color:var(--amarelo)}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--cartao)}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+.fab-carrinho{background:var(--destaque);color:#fff}
+.campo input,.campo select{background:var(--cartao);color:var(--tinta)}
+@media (prefers-reduced-motion:reduce){.chama svg{animation:none}}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "la-brasa-burger-aracaju",
+  nome: "La Brasa Burger",
+  whatsapp: "5579998913213",           // confirmado: teste de link (conta comercial) e Google Maps (79) 99891-3213
+  instagram: "labrasaburger.aracaju",
+  msgPadrao: "Olá, La Brasa Burger! Vim pelo site e quero fazer um pedido.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: ["Burgers", "Para acompanhar"],
+  nomeCatalogo: "cardápio",
+  rotuloTamanho: "Tipo",
+  rotuloCor: "Opção"
+};
+/* Linha de produtos tirada das postagens do Instagram @labrasaburger.aracaju (conferidas em 08/12/2026).
+   O cardápio online (Saipos) não abriu na conferência: sem preço público confirmado, todos os itens ficam "Consultar". */
+window.PRODUTOS = [
+  {id:"burgers-da-casa", nome:"Burgers da casa", cat:"Burgers", preco:null, img:"img/g-ddkathqm9n.jpg", selo:"Gigante", tamanhos:["Fraldinha", "Picanha", "Baconese"], resumo:"Burger de respeito, gigante e grelhado.", desc:"Burgers grandes e grelhados, com opções de fraldinha, picanha e baconese. Escolha o tipo e confirme sabores e preços no WhatsApp."},
+  {id:"burger-fraldinha-cheddar", nome:"Burger de fraldinha com cheddar e bacon", cat:"Burgers", preco:null, resumo:"Pão com gergelim, cheddar, molho gourmet, cebola caramelizada e bacon.", desc:"Pão com gergelim, burger de fraldinha, cheddar, molho gourmet, cebola caramelizada e bacon."},
+  {id:"combo", nome:"Combo burger, batata e refri", cat:"Burgers", preco:null, img:"img/g-ddfdcpaq2hd.jpg", selo:"Combo", resumo:"Burger, batata e refrigerante.", desc:"Combo com burger, batata e refrigerante. Opções e preço no WhatsApp."},
+  {id:"smash", nome:"Smash burger", cat:"Burgers", preco:null, resumo:"Smash na chapa.", desc:"Smash burger. Sabores e preço no WhatsApp."},
+  {id:"batata", nome:"Batata ondulada", cat:"Para acompanhar", preco:null, resumo:"Para acompanhar o burger.", desc:"Porção de batata ondulada. Tamanhos e preço no WhatsApp."},
+  {id:"sorvete", nome:"Sorvete", cat:"Para acompanhar", preco:null, resumo:"A sobremesa depois do burger.", desc:"Sorvete para a sobremesa. Sabores no WhatsApp."},
+  {id:"chopp", nome:"Chopp Brahma", cat:"Para acompanhar", preco:null, resumo:"Gelado, para acompanhar.", desc:"Chopp Brahma gelado. Também tem drinks: pergunte no WhatsApp."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#cardapio">Pular para o cardápio</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">La Brasa</a>
+    <nav aria-label="Seções"><a href="#cardapio">Cardápio</a><a href="#casa">A casa</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="hero-fundo" aria-hidden="true"><img src="img/g-dc9c6nrqqfc.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="chama"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2s5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 1-3.5S9 11 11 11c0-4 1-9 1-9Z"/></svg>Orla de Atalaia · Aracaju</span>
+    <h1><span class="p">Burger</span> <span class="p" style="animation-delay:.12s">de</span><br><em><span class="p" style="animation-delay:.26s">respeito</span></em></h1>
+    <p class="lead">Gigante e saboroso, na Av. Rotary, em Atalaia. Escolha o seu, monte o pedido aqui e envie direto no WhatsApp do La Brasa.</p>
+    <div class="acoes"><a href="#cardapio" class="btn btn-cheio">Ver cardápio</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Pedir no WhatsApp</span></a></div>
+    <div class="numeros">
+      <div class="num revela"><b data-conta="4.8" data-dec="1">0</b><small>nota no Google</small></div>
+      <div class="num revela" style="--d:100ms"><b data-conta="1935">0</b><small>avaliações</small></div>
+      <div class="num revela" style="--d:200ms"><b data-conta="7">0</b><small>dias por semana</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="xadrez" aria-hidden="true"></div>
+<div class="faixa-frases" aria-hidden="true"><div class="faixa-trilho">
+  <span>Burger de respeito</span><span>🔥</span><span>Espaço Kids grátis</span><span>🔥</span><span>Chopp gelado</span><span>🔥</span><span>Todos os dias</span><span>🔥</span><span>Orla de Atalaia</span><span>🔥</span>
+  <span>Burger de respeito</span><span>🔥</span><span>Espaço Kids grátis</span><span>🔥</span><span>Chopp gelado</span><span>🔥</span><span>Todos os dias</span><span>🔥</span><span>Orla de Atalaia</span><span>🔥</span>
+</div></div>
+<div class="xadrez" aria-hidden="true"></div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Cardápio</span><h2>Bateu a <em>fome?</em></h2></div>
+      <p>Toque no item, escolha a quantidade e monte o pedido. No fim, ele vai pronto para o WhatsApp do La Brasa, que confirma sabores e valores.</p>
+    </div>
+    <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar por categoria"></div>
+    <div class="grade" id="grade"></div>
+    <div class="pedir-online revela"><p><strong>Prefere o cardápio completo?</strong><br>Veja todos os sabores e preços e peça pelo cardápio online da loja.</p><a class="btn btn-cheio" href="https://labrasaburgeraracaju.saipos.com" target="_blank" rel="noopener">Cardápio online</a></div>
+  </div>
+</section>
+
+<section id="galeria" class="fundo-cartao">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">Direto da brasa</span><h2>Dá <em>água</em> na boca</h2></div></div>
+    <div class="galeria">
+      <figure class="revela"><img src="img/g-dc1wd74koz.jpg" alt="Burger com queijo, presunto e salada" loading="lazy"></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/g-dcwjymqjnt.jpg" alt="Burger com empanado crocante" loading="lazy"></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/g-ddaarugkf7v.jpg" alt="Burger com bacon e cheddar" loading="lazy"></figure>
+      <figure class="revela" style="--d:240ms"><img src="img/g-ddfdcpaq2hd.jpg" alt="Burger com batata ondulada na tábua" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="casa">
+  <div class="wrap duas">
+    <figure class="foto-casa revela"><img src="img/salao.jpg" alt="Salão do La Brasa Burger com a logo iluminada" loading="lazy"></figure>
+    <div class="revela" style="--d:120ms">
+      <span class="sobre-titulo">A casa</span>
+      <h2>Chama a <em>galera</em></h2>
+      <p>Na Av. Rotary, pertinho da Orla de Atalaia. Lugar para ir com a família, comemorar o aniversário ou só matar a fome depois da praia.</p>
+      <div class="vantagens">
+        <div><b>🧸</b><span><strong>Espaço Kids grátis</strong><br>As crianças brincam enquanto você come.</span></div>
+        <div><b>🎂</b><span><strong>Aniversários</strong><br>Traga a turma e comemore no La Brasa.</span></div>
+        <div><b>🍺</b><span><strong>Chopp e drinks</strong><br>Chopp Brahma gelado para acompanhar.</span></div>
+      </div>
+      <a class="btn btn-cheio" href="#visite">Ver endereço e horário</a>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="fundo-cartao">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem comeu, aprovou</span>
+      <div class="nota-google"><b>4,8</b><span><span class="estrelas">★★★★★</span><br>1.935 avaliações no Google</span></div></div>
+    <div class="depo-grade">
+      <figure class="depo revela"><div class="estrelas">★★★★★</div><blockquote>“Muito saborosos os lanches, principalmente os de bacon.”</blockquote><figcaption>Reneê<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:100ms"><div class="estrelas">★★★★★</div><blockquote>“Além de bonito, muito saboroso. Gosto bastante.”</blockquote><figcaption>Erika<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:200ms"><div class="estrelas">★★★★★</div><blockquote>“Maravilhoso! Estão de parabéns, todos da equipe.”</blockquote><figcaption>Ana Lívia<small>Avaliação no Google</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:3rem">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Peça e ganhe cashback para o próximo burger</strong>Parte do valor volta para você usar no próximo pedido.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Bora pro <em>La Brasa</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Av. Rotary, 139<br>Atalaia, Aracaju/SE · 49037-550</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Todos os dias</span><span>17h30 às 23h30</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(79) 99891-3213</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/labrasaburger.aracaju/" target="_blank" rel="noopener">@labrasaburger.aracaju</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=La+Brasa+Burger+Av.+Rotary+139+Atalaia+Aracaju" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa do La Brasa Burger" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=La+Brasa+Burger,+Av.+Rotary,+139,+Atalaia,+Aracaju&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>La Brasa Burger</strong> · Atalaia, Aracaju/SE</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do item">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Seu pedido">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Seu pedido</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Receber como</span><select data-campo="Receber como"><option>Delivery</option><option>Retirar no local</option><option>Comer na casa</option></select></label>
+      <label class="campo"><span>Observações</span><input data-campo="Observações" placeholder="Ex.: sem cebola, ponto da carne"></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar pedido no WhatsApp</button>
+      <p class="nota">Valores, taxa de entrega e endereço são confirmados no WhatsApp. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Bateu a fome? Monte o pedido e envie no WhatsApp! <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null;
+      var fmt = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
