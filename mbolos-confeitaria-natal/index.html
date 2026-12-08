@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>MBolos | Confeitaria personalizada em Natal/RN</title>
+<meta name="description" content="MBolos Confeitaria Personalizada, Natal/RN. Bolos personalizados, tortas, doces e salgados por encomenda, com orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#fff7ef">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Dancing+Script:wght@700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{--f-titulo:"Baloo 2",system-ui,sans-serif;--f-texto:"Mulish",system-ui,sans-serif;--fundo:#fff7ef;--tinta:#3d1f1c;--cartao:#fff;--linha:#f0dccd;--destaque:#8c2a25;--destaque-txt:#8c2a25;--sobre-destaque:#fff;--topo-bg:rgba(255,247,239,.92);--raio:24px;--rosa:#f3b6c4;--amarelo:#ffd35c;--azul:#3d7fd1;--verde:#4bb38a;--creme:#fdeedd}
+h2{line-height:1.05}
+h2 em,.hero h1 em{font-style:normal;color:var(--destaque);font-family:"Dancing Script",cursive;font-weight:700}
+.marca{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-family:"Dancing Script",cursive;font-size:1.7rem;color:var(--destaque);line-height:1}
+.marca img{width:44px;height:44px;border-radius:50%;flex:none;border:1px solid var(--linha);object-fit:cover}
+/* confete */
+.confete{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.confete i{position:absolute;width:10px;height:10px;border-radius:3px;opacity:.75;animation:cai 9s linear infinite}
+.confete i:nth-child(3n){border-radius:50%}
+@keyframes cai{from{transform:translateY(-10vh) rotate(0)}to{transform:translateY(110vh) rotate(540deg)}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:6.5rem 0 3rem;background:radial-gradient(70% 55% at 95% 5%,#ffe3ea 0%,transparent 60%),radial-gradient(60% 50% at 0% 100%,#fff0c7 0%,transparent 60%),var(--fundo);overflow:hidden}
+.hero-grade{position:relative;display:grid;gap:2.5rem;align-items:center}
+@media(min-width:960px){.hero-grade{grid-template-columns:1.05fr 1fr}}
+.hero h1{font-size:clamp(2.7rem,9vw,5.2rem);font-weight:700;letter-spacing:-.01em;line-height:1}
+.hero h1 em{font-size:1.12em}
+.hero h1 .p{display:inline-block;animation:palavra .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes palavra{from{opacity:0;transform:translateY(.5em) rotate(-3deg)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.05rem;max-width:32rem;opacity:.85;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.selo-topo{display:inline-flex;align-items:center;gap:.6rem;background:var(--cartao);border:1px solid var(--linha);border-radius:999px;padding:.4rem 1rem .4rem .4rem;font-size:.875rem;font-weight:600;margin-bottom:1.2rem}
+.selo-topo b{white-space:nowrap;flex:none;background:var(--destaque);color:#fff;border-radius:999px;padding:.25rem .7rem}
+.colagem{position:relative;aspect-ratio:1/1.08;max-width:520px;margin-inline:auto;width:100%}
+.colagem figure{position:absolute;margin:0;overflow:hidden;box-shadow:0 30px 60px -30px rgba(61,31,28,.5);border:6px solid #fff;border-radius:28px}
+.colagem img{width:100%;height:100%;object-fit:cover}
+.colagem .a{inset:0 22% 10% 0;transform:rotate(-2deg);animation:flutua 7s ease-in-out infinite}
+.colagem .b{width:46%;aspect-ratio:4/5;right:0;bottom:0;animation:flutua 8s 1s ease-in-out infinite reverse}
+.colagem .c{width:36%;aspect-ratio:1;right:2%;top:4%;border-radius:50%;animation:flutua 6s .5s ease-in-out infinite}
+@keyframes flutua{50%{translate:0 -12px}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:30rem}
+.num{background:var(--cartao);border:1px solid var(--linha);border-radius:18px;padding:.9rem .6rem;text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-size:2rem;line-height:1;color:var(--destaque)}
+.num small{display:block;margin-top:.3rem;line-height:1.25}
+.num:nth-child(1){border-bottom:4px solid var(--amarelo)}.num:nth-child(2){border-bottom:4px solid var(--rosa)}.num:nth-child(3){border-bottom:4px solid var(--azul)}
+/* faixa de temas */
+.faixa-temas{background:var(--destaque);color:#fff;overflow:hidden;padding:.9rem 0;font-family:var(--f-titulo);font-size:1.25rem;font-weight:600}
+.faixa-temas .faixa-trilho{gap:2.2rem;padding-right:2.2rem;animation-duration:40s;white-space:nowrap}
+.faixa-temas span::after{content:"✦";margin-left:2.2rem;color:var(--amarelo)}
+.faixa-fotos{overflow:hidden;padding:1.2rem 0 0}
+.faixa-fotos .faixa-trilho{gap:1rem;padding-right:1rem;animation-duration:50s}
+.faixa-fotos img{width:170px;height:200px;object-fit:cover;border-radius:22px}
+@media(min-width:860px){.faixa-fotos img{width:230px;height:270px}}
+/* cardápio */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.8;margin:0}
+.card-img{aspect-ratio:4/5}
+.folha-img img{aspect-ratio:4/5;object-position:50% 50%}
+.card.sem-img{background:var(--creme)}
+.card.sem-img .selo{background:var(--destaque);color:#fff}
+.nota-cat{font-size:.875rem;opacity:.75;margin-top:1.4rem;text-align:center}
+/* como funciona */
+.passos{display:grid;gap:1rem;counter-reset:p}
+@media(min-width:860px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo{background:var(--cartao);border:1px solid var(--linha);border-radius:var(--raio);padding:1.4rem 1.3rem;position:relative}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--amarelo);color:var(--tinta);font-family:var(--f-titulo);font-weight:700;font-size:1.3rem;margin-bottom:.7rem}
+.passo:nth-child(2)::before{background:var(--rosa)}.passo:nth-child(3)::before{background:#bcd7f6}
+.passo h3{font-family:var(--f-titulo);font-size:1.3rem;margin:0 0 .3rem}
+.passo p{margin:0;opacity:.82}
+.fundo-creme{background:var(--creme)}
+.nota-google{display:flex;align-items:center;gap:.8rem;margin-bottom:1.6rem}
+.nota-google b{font-family:var(--f-titulo);font-size:3rem;line-height:1;font-weight:700;color:var(--destaque)}
+.nota-google span{font-size:.9rem;opacity:.8}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0}
+.horario-tab{display:grid;grid-template-columns:auto auto;gap:.15rem 1.2rem}
+.fab-carrinho{background:var(--destaque);color:#fff}
+@media (prefers-reduced-motion:reduce){.confete{display:none}.colagem figure{animation:none}}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "mbolos-confeitaria-natal",
+  nome: "MBolos",
+  whatsapp: "558488357996",            // confirmado: botão "Whatsapp para Encomendas" do Linktree oficial (wa.me/558488357996), mesmo número (84) 98835-7996 da bio e do Google Maps
+  instagram: "mbolosconfeitaria",
+  intencao: "quero fazer um orçamento",
+  msgPadrao: "Olá, MBolos! Vim pelo site e queria um orçamento.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: ["Bolos personalizados", "Casamento e festas", "Doces e salgados", "Kits e presentes"],
+  nomeCatalogo: "cardápio",
+  rotuloTamanho: "Tamanho",
+  rotuloCor: "Opção"
+};
+/* Linha de produtos tirada da bio e dos destaques do Instagram @mbolosconfeitaria (conferidos em 08/12/2026).
+   Fotos: posts do próprio perfil. Sem preço público: todos os itens ficam "Consultar". */
+var PB = "Bolos personalizados", CF = "Casamento e festas", DS = "Doces e salgados", KP = "Kits e presentes";
+window.PRODUTOS = [
+  {id:"bolo-tematico", nome:"Bolo personalizado temático", cat:PB, img:"img/professor.jpg", preco:null, selo:"Seu tema", resumo:"Profissões, aniversários e datas especiais.", desc:"Bolo decorado com o tema da sua comemoração. Na foto, o bolo para o Dia do Professor. Conte o tema, a data e o número de convidados, e a MBolos monta o orçamento."},
+  {id:"bolo-formatura", nome:"Bolo de formatura e profissões", cat:PB, img:"img/oab.jpg", preco:null, resumo:"Para celebrar a aprovação ou a nova profissão.", desc:"Bolo personalizado para formaturas e conquistas profissionais. Na foto, o bolo da aprovação na OAB."},
+  {id:"bolo-15-anos", nome:"Bolo de 15 anos", cat:PB, img:"img/quinze.jpg", preco:null, desc:"Bolo personalizado para festa de 15 anos, com a decoração combinada com você."},
+  {id:"bolo-infantil", nome:"Bolo infantil temático", cat:PB, img:"img/fundo-mar.jpg", preco:null, resumo:"Na foto, o tema fundo do mar.", desc:"Bolo e doces decorados no tema da festa das crianças. Na foto, o tema fundo do mar, com docinhos combinando."},
+  {id:"naked-cake", nome:"Naked cake", cat:PB, preco:null, desc:"Naked cake por encomenda. Sabores e tamanhos no atendimento."},
+  {id:"bento-cake", nome:"Bentô cake", cat:PB, preco:null, desc:"Bentô cake por encomenda, para presentear ou comemorar. Sabores e frase no atendimento."},
+  {id:"bolo-casamento", nome:"Bolo de casamento", cat:CF, img:"img/casamento.jpg", preco:null, selo:"Casamento", resumo:"Andares, iniciais dos noivos e flores secas.", desc:"Bolo de casamento e de mini wedding, com andares e decoração combinada com os noivos. Na foto, o bolo com as iniciais do casal e flores secas."},
+  {id:"mesa-festa", nome:"Bolo e doces para a mesa da festa", cat:CF, img:"img/mesa.jpg", preco:null, resumo:"Bolo e docinhos no tema da decoração.", desc:"Bolo personalizado e docinhos combinando com a mesa da festa. Diga o tema, a data e o número de convidados."},
+  {id:"kit-festa", nome:"Kit festa", cat:CF, preco:null, desc:"Kit com bolo, doces e salgados para a sua festa. Itens e quantidades no atendimento."},
+  {id:"docinhos", nome:"Docinhos", cat:DS, img:"img/docinhos.jpg", preco:null, resumo:"Brigadeiro, beijinho e outros sabores.", desc:"Docinhos para festas, como brigadeiro, beijinho de coco e copinhos de chocolate. Sabores e quantidade mínima no atendimento."},
+  {id:"tortas", nome:"Tortas", cat:DS, preco:null, desc:"Tortas por encomenda. Sabores e tamanhos no atendimento."},
+  {id:"salgados", nome:"Salgados", cat:DS, preco:null, desc:"Salgados para festas e reuniões. Sabores e quantidade mínima no atendimento."},
+  {id:"trufas", nome:"Trufas decoradas", cat:DS, preco:null, desc:"Trufas decoradas no tema da festa ou para presentear."},
+  {id:"pirulitos", nome:"Pirulitos decorados", cat:DS, preco:null, desc:"Pirulitos decorados para lembrancinhas e mesas de festa."},
+  {id:"coffee-break", nome:"Coffee break", cat:KP, preco:null, desc:"Doces e salgados para reuniões, eventos e coffee break de empresa. Conte o número de pessoas e a data."},
+  {id:"presentes", nome:"Presentes e datas especiais", cat:KP, preco:null, desc:"Presentes doces para Páscoa, Dia das Mães, Dia dos Namorados, Natal e outras datas."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#cardapio">Pular para o cardápio</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">MBolos</a>
+    <nav aria-label="Seções"><a href="#cardapio">Cardápio</a><a href="#como">Como pedir</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir orçamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="confete" aria-hidden="true">
+    <i style="left:6%;background:#ffd35c;animation-delay:-1s"></i><i style="left:18%;background:#f3b6c4;animation-delay:-4s;animation-duration:11s"></i><i style="left:31%;background:#3d7fd1;animation-delay:-7s"></i><i style="left:47%;background:#4bb38a;animation-delay:-2s;animation-duration:12s"></i><i style="left:62%;background:#ffd35c;animation-delay:-5s"></i><i style="left:76%;background:#f3b6c4;animation-delay:-8s;animation-duration:10s"></i><i style="left:89%;background:#3d7fd1;animation-delay:-3s"></i>
+  </div>
+  <div class="wrap hero-grade">
+    <div>
+      <span class="selo-topo"><b>Sob encomenda</b> Natal/RN</span>
+      <h1><span class="p">Doces</span> <em><span class="p" style="animation-delay:.14s">memórias</span></em> <span class="p" style="animation-delay:.28s">para</span> <span class="p" style="animation-delay:.38s">a sua</span> <span class="p" style="animation-delay:.48s">festa</span></h1>
+      <p class="lead">Bolos personalizados, tortas, doces e salgados por encomenda em Natal/RN. Escolha o que precisa, diga a data e o tema, e envie o orçamento direto no WhatsApp da MBolos.</p>
+      <div class="acoes"><a href="#cardapio" class="btn btn-cheio">Ver cardápio</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Pedir orçamento</span></a></div>
+      <div class="numeros">
+        <div class="num revela"><b data-conta="4.9" data-dec="1">0</b><small>nota no Google</small></div>
+        <div class="num revela" style="--d:100ms"><b data-conta="52">0</b><small>avaliações</small></div>
+        <div class="num revela" style="--d:200ms"><b data-conta="6">0</b><small>dias por semana</small></div>
+      </div>
+    </div>
+    <div class="colagem" aria-hidden="true">
+      <figure class="a"><img src="img/professor.jpg" alt="" fetchpriority="high"></figure>
+      <figure class="b"><img src="img/casamento.jpg" alt=""></figure>
+      <figure class="c"><img src="img/oab.jpg" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<div class="faixa-temas" aria-hidden="true"><div class="faixa-trilho">
+  <span>Aniversário</span><span>Formatura</span><span>15 anos</span><span>Casamento</span><span>Infantil</span><span>Naked cake</span><span>Bentô cake</span><span>Coffee break</span>
+  <span>Aniversário</span><span>Formatura</span><span>15 anos</span><span>Casamento</span><span>Infantil</span><span>Naked cake</span><span>Bentô cake</span><span>Coffee break</span>
+</div></div>
+
+<div class="faixa-fotos" aria-hidden="true"><div class="faixa-trilho">
+  <img src="img/professor.jpg" alt="" loading="lazy"><img src="img/fundo-mar.jpg" alt="" loading="lazy"><img src="img/casamento.jpg" alt="" loading="lazy"><img src="img/quinze.jpg" alt="" loading="lazy"><img src="img/docinhos.jpg" alt="" loading="lazy"><img src="img/oab.jpg" alt="" loading="lazy"><img src="img/mesa.jpg" alt="" loading="lazy">
+  <img src="img/professor.jpg" alt="" loading="lazy"><img src="img/fundo-mar.jpg" alt="" loading="lazy"><img src="img/casamento.jpg" alt="" loading="lazy"><img src="img/quinze.jpg" alt="" loading="lazy"><img src="img/docinhos.jpg" alt="" loading="lazy"><img src="img/oab.jpg" alt="" loading="lazy"><img src="img/mesa.jpg" alt="" loading="lazy">
+</div></div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Cardápio de encomendas</span><h2>Monte o seu <em>orçamento</em></h2></div>
+      <p>Cada bolo é feito sob medida. Escolha os itens, conte o tema e a data, e a MBolos responde com o valor no WhatsApp.</p>
+    </div>
+    <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar por categoria"></div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">Preços, sabores e tamanhos são passados no atendimento, conforme o tema e o número de convidados.</p>
+  </div>
+</section>
+
+<section id="como" class="fundo-creme">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Como pedir</span><h2>Em três <em>passos</em></h2></div>
+    <div class="passos" style="margin-top:1.6rem">
+      <div class="passo revela"><h3>Escolha</h3><p>Adicione ao orçamento o bolo, os doces e os salgados que você quer.</p></div>
+      <div class="passo revela" style="--d:100ms"><h3>Conte os detalhes</h3><p>Diga a data da festa, o tema e para quantas pessoas é.</p></div>
+      <div class="passo revela" style="--d:200ms"><h3>Envie no WhatsApp</h3><p>A mensagem sai pronta, com tudo listado. É só enviar e combinar com a MBolos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem prova, recomenda</span>
+      <div class="nota-google"><b>4,9</b><span>★★★★★<br>52 avaliações no Google</span></div></div>
+    <div class="depo-grade">
+      <figure class="depo revela"><div class="estrelas">★★★★★</div><blockquote>“Um capricho com a minha encomenda, amamos tudo. Fiquei viciada nos docinhos, principalmente na empadinha doce e na delícia de uva.”</blockquote><figcaption>Leonora<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:100ms"><div class="estrelas">★★★★★</div><blockquote>“Encontrei aqui na pesquisa Google e me surpreendi com a qualidade. Decoração do jeito que pedi, bolo molhadinho e recheio saboroso. Todos amaram!”</blockquote><figcaption>Taiane<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:200ms"><div class="estrelas">★★★★★</div><blockquote>“Achei o bolo bonito e, principalmente, gostoso. Deu para a quantidade prevista de convidados e sobrou. A equipe foi bem atenciosa. Recomendo.”</blockquote><figcaption>Ivana<small>Avaliação no Google</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:0">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Encomende e ganhe cashback para a próxima festa</strong>Parte do valor volta para você usar na próxima encomenda.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Retire ou <em>receba</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>R. Cel. Mário Cabral, 82<br>Nova Descoberta, Natal/RN · 59075-370</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario-tab"><span>Seg, ter, qui, sex e sáb</span><span>9h às 18h</span><span>Quarta</span><span>9h às 16h</span><span>Domingo</span><span>Fechado</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(84) 98835-7996</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/mbolosconfeitaria/" target="_blank" rel="noopener">@mbolosconfeitaria</a></div></li>
+      </ul>
+      <p style="font-size:.9rem;opacity:.75">Retirada na porta e entrega sem contato, conforme o Google.</p>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=MBolos+Confeitaria+Personalizada+R.+Cel.+Mario+Cabral+82+Natal" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" href="https://wa.me/c/558488357996" target="_blank" rel="noopener">Catálogo no WhatsApp</a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da MBolos" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=MBolos+Confeitaria+Personalizada,+R.+Cel.+Mario+Cabral,+82,+Natal&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>MBolos Confeitaria Personalizada</strong> · Natal/RN</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do item">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Seu orçamento">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Seu orçamento</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Data da festa</span><input type="date" data-campo="Data da festa"></label>
+      <label class="campo"><span>Tema</span><input data-campo="Tema" placeholder="Ex.: fundo do mar, formatura"></label>
+      <label class="campo"><span>Para quantas pessoas?</span><input type="number" inputmode="numeric" min="1" data-campo="Pessoas" placeholder="Ex.: 30"></label>
+      <label class="campo"><span>Receber como</span><select data-campo="Receber como"><option>Retirar na loja</option><option>Entrega (combinar)</option></select></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar orçamento no WhatsApp</button>
+      <p class="nota">Os valores são passados pela MBolos no WhatsApp. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Monte seu orçamento e envie no WhatsApp. <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir orçamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null;
+      var fmt = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>

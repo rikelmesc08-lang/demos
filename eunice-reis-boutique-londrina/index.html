@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Eunice Reis Boutique | Moda feminina em Londrina</title>
+<meta name="description" content="Eunice Reis Boutique, moda feminina multimarcas e alfaiataria do 36 ao 50. Boulevard Shopping, piso 2, Londrina/PR.">
+<meta name="theme-color" content="#faf6f1">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{--f-titulo:"Playfair Display",Georgia,serif;--f-texto:"Karla",system-ui,sans-serif;--fundo:#faf6f1;--tinta:#2a1714;--cartao:#fff;--linha:#eadfd3;--destaque:#7d1a17;--destaque-txt:#7d1a17;--sobre-destaque:#fff;--topo-bg:rgba(250,246,241,.92);--raio:18px;--ouro:#b8914a;--vinho:#7d1a17;--creme:#f2e9de}
+h2 em,.hero h1 em{font-style:italic;color:var(--destaque)}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-style:italic;font-size:1.35rem;font-weight:500;line-height:1}
+.marca img{width:44px;height:44px;border-radius:50%;flex:none}
+.topo{background:var(--topo-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;padding:7rem 0 3rem;overflow:hidden;isolation:isolate;color:#fff}
+.hero-fundo{position:absolute;inset:0;z-index:-1}
+.hero-fundo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:zoom 16s ease-out both}
+.hero-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,23,20,.35) 0%,rgba(42,23,20,.15) 35%,rgba(42,23,20,.88) 80%,rgba(42,23,20,.95) 100%)}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero h1{font-size:clamp(2.6rem,9vw,5.4rem);font-weight:500;line-height:1.04;margin-bottom:.4em}
+.hero h1 em{color:#e9c98d}
+.hero h1 .p{display:inline-block;animation:palavra .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes palavra{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.1rem;max-width:32rem;opacity:.92;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+.hero .btn{color:#fff;border-color:rgba(255,255,255,.7)}
+.hero .btn-cheio{background:#fff;color:var(--vinho);border-color:#fff}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.selo-topo{display:inline-block;border:1px solid rgba(233,201,141,.7);color:#e9c98d;border-radius:999px;padding:.4rem 1rem;font-size:.875rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:1rem}
+.faixa-txt{background:var(--vinho);color:#f5e6cc;overflow:hidden;padding:.8rem 0}
+.faixa-txt .faixa-trilho{gap:2.2rem;padding-right:2.2rem;animation-duration:30s}
+.faixa-txt span{font-family:var(--f-titulo);font-style:italic;font-size:1.2rem;white-space:nowrap}
+/* catálogo */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.8;margin:0}
+.card-img img{object-position:50% 30%}
+.folha-img img{object-position:50% 30%}
+.selo{background:var(--vinho);color:#fff}
+.nota-cat{font-size:.875rem;opacity:.75;margin-top:1.4rem;text-align:center}
+/* sobre */
+.fundo-creme{background:var(--creme)}
+.duas{display:grid;gap:1.5rem}
+@media(min-width:860px){.duas{grid-template-columns:1fr 1fr;align-items:center}}
+.fotos-loja{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.fotos-loja figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.fotos-loja figure:nth-child(2){transform:translateY(1.6rem)}
+.fotos-loja img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.selos{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.selos span{background:var(--cartao);border:1px solid var(--linha);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:500}
+.nota-google{display:flex;align-items:center;gap:.8rem;margin-bottom:1.6rem}
+.nota-google b{font-family:var(--f-titulo);font-size:3rem;line-height:1;font-weight:600;color:var(--destaque)}
+.nota-google span{font-size:.9rem;opacity:.8}
+.estrelas{color:var(--ouro)}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0}
+.fab-carrinho{background:var(--vinho);color:#fff}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "eunice-reis-boutique-londrina",
+  nome: "Eunice Reis",
+  whatsapp: "554399688487",            // confirmado: botão "Entre em contato!" do Linktree oficial (linktr.ee/eunicereisoficial) e Google Maps, (43) 99968-8487
+  instagram: "eunicereisoficial",
+  msgPadrao: "Olá, Eunice Reis! Vim pelo site e gostaria de ver alguns looks.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: ["Vestidos", "Festa", "Conjuntos", "Blusas e camisas", "Alfaiataria e jeans"],
+  nomeCatalogo: "catálogo",
+  rotuloTamanho: "Tamanho",
+  rotuloCor: "Cor",
+  intencao: "tenho interesse nestas peças"
+};
+/* Peças dos posts do Instagram @eunicereisoficial (descrições das legendas e das fotos). Preços e estoque: consultar. */
+var TAM = ["36", "38", "40", "42", "44", "46", "48", "50"];
+window.PRODUTOS = [
+  {id:"vestido-bolinhas", nome:"Vestido de bolinhas com faixa", cat:"Vestidos", preco:null, img:"img/p-dgatxmsfkz.jpg", selo:"Novidade", tamanhos:TAM, desc:"Vestido off-white de bolinhas azuis, com faixa azul na cintura."},
+  {id:"vestido-listrado", nome:"Vestido longo listrado", cat:"Vestidos", preco:null, img:"img/p-dgkny8uraon.jpg", tamanhos:TAM, desc:"Aquele vestido fresquinho, confortável e super em alta, perfeito para os dias mais quentes com estilo e elegância."},
+  {id:"vestido-estampa-azul", nome:"Vestido estampado azul", cat:"Vestidos", preco:null, img:"img/p-dgx8efafvit.jpg", tamanhos:TAM, desc:"Vestido midi com estampa em azul e off-white."},
+  {id:"vestido-folhagem", nome:"Vestido estampa folhagem", cat:"Vestidos", preco:null, img:"img/p-dfjmrnfqhb.jpg", tamanhos:TAM, desc:"Vestido com estampa de folhagens em azul e branco."},
+  {id:"vestido-verde-agua", nome:"Vestido midi verde-água", cat:"Vestidos", preco:null, img:"img/p-dgairh5lmqd.jpg", tamanhos:TAM, desc:"Vestido midi verde-água com babado nos ombros e faixa na cintura."},
+  {id:"vestido-marinho", nome:"Vestido longo azul-marinho", cat:"Vestidos", preco:null, img:"img/p-dgqqcm8flaf.jpg", tamanhos:TAM, desc:"Vestido longo azul-marinho, decote V e faixa na cintura."},
+  {id:"vestido-costas", nome:"Vestido longo com detalhe nas costas", cat:"Festa", preco:null, img:"img/p-dfczmwzxchx.jpg", selo:"Festas", tamanhos:TAM, desc:"Destaque especial para as costas, que dão ainda mais charme e elegância à peça. Uma excelente escolha para celebrações, confraternizações de fim de ano e formaturas."},
+  {id:"vestido-magenta", nome:"Vestido midi transpassado magenta", cat:"Festa", preco:null, img:"img/p-dfzr1mzlisz.jpg", tamanhos:TAM, desc:"Vestido midi transpassado com mangas soltas e faixa na cintura."},
+  {id:"conjunto-pistache", nome:"Conjunto verde pistache risca de giz", cat:"Conjuntos", preco:null, img:"img/p-dgihtnlhcio.jpg", selo:"Verão", tamanhos:TAM, desc:"Verde pistache com risca de giz: uma combinação que transmite elegância e leveza. Moderna, delicada e perfeita para os dias de verão."},
+  {id:"conjunto-resort", nome:"Conjunto de malha caramelo", cat:"Conjuntos", preco:null, img:"img/p-df2btfzrz2d.jpg", tamanhos:TAM, desc:"O conjunto que une conforto e estilo, perfeito para viajar ou aproveitar dias deliciosos em um resort. Leve, elegante e versátil."},
+  {id:"conjunto-rose", nome:"Conjunto blusa frente única e calça", cat:"Conjuntos", preco:null, img:"img/p-dgnhrbllvvq.jpg", tamanhos:TAM, desc:"Blusa frente única com faixa e calça de alfaiataria em tom rosé."},
+  {id:"conjunto-xadrez", nome:"Conjunto xadrez colete e saia", cat:"Conjuntos", preco:null, img:"img/p-dfhitgefmzr.jpg", tamanhos:TAM, desc:"Colete e saia longa em xadrez claro."},
+  {id:"conjunto-bermuda", nome:"Conjunto blusa de alça e bermuda", cat:"Conjuntos", preco:null, img:"img/p-dgtggnmfrth.jpg", tamanhos:TAM, desc:"Conjunto off-white com bermuda bordada e blusa de alça."},
+  {id:"blusa-delicada", nome:"Blusa com detalhes delicados", cat:"Blusas e camisas", preco:null, img:"img/p-deyg7crxo.jpg", tamanhos:TAM, cores:["Preta", "Clara"], desc:"Blusa com detalhes super delicados que fazem toda a diferença na produção. Disponível em duas cores."},
+  {id:"blusa-listrada", nome:"Blusa listrada", cat:"Blusas e camisas", preco:null, img:"img/p-dgfws8obmz9.jpg", tamanhos:TAM, desc:"Peça fresquinha, leve e confortável. Boa ideia também para presente ou amigo-secreto."},
+  {id:"camisa-listrada", nome:"Camisa listrada", cat:"Blusas e camisas", preco:null, img:"img/p-dfltpvxlmga.jpg", tamanhos:TAM, desc:"Camisa de listras para usar aberta sobre a regata."},
+  {id:"casaqueto", nome:"Casaqueto", cat:"Alfaiataria e jeans", preco:null, img:"img/p-dexl8kwhayk.jpg", tamanhos:TAM, desc:"A peça-chave para transformar o look: um toque moderno e elegante, deixando a produção mais sofisticada e versátil."},
+  {id:"jeans", nome:"Calça jeans Looper", cat:"Alfaiataria e jeans", preco:null, img:"img/p-dfvpe2hbyku.jpg", tamanhos:TAM, desc:"Jeans que valoriza a silhueta, modela o corpo e oferece muito conforto. Vários modelos na loja."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#catalogo">Pular para o catálogo</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">Eunice Reis</a>
+    <nav aria-label="Seções"><a href="#catalogo">Looks</a><a href="#loja">A loja</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="hero-fundo" aria-hidden="true"><img src="img/p-de5fb3rlull.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap">
+    <span class="selo-topo">Multimarcas &amp; alfaiataria</span>
+    <h1><span class="p">Looks</span> <span class="p" style="animation-delay:.12s">que</span> <span class="p" style="animation-delay:.24s">valorizam</span> <em><span class="p" style="animation-delay:.38s">você</span></em></h1>
+    <p class="lead">Moda feminina do 36 ao 50 no Boulevard Shopping, em Londrina. Escolha as peças, o tamanho, e mande a sua sacola direto no WhatsApp da loja.</p>
+    <div class="acoes"><a href="#catalogo" class="btn btn-cheio">Ver looks</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Falar no WhatsApp</span></a></div>
+  </div>
+</section>
+
+<div class="faixa-txt" aria-hidden="true"><div class="faixa-trilho">
+  <span>Vestidos</span><span>✦</span><span>Conjuntos</span><span>✦</span><span>Alfaiataria</span><span>✦</span><span>Do 36 ao 50</span><span>✦</span><span>Boulevard Shopping</span><span>✦</span>
+  <span>Vestidos</span><span>✦</span><span>Conjuntos</span><span>✦</span><span>Alfaiataria</span><span>✦</span><span>Do 36 ao 50</span><span>✦</span><span>Boulevard Shopping</span><span>✦</span>
+</div></div>
+
+<section id="catalogo">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Catálogo</span><h2>Escolha o seu <em>look</em></h2></div>
+      <p>Toque na peça, escolha o tamanho e coloque na sacola. A equipe confirma pelo WhatsApp o estoque, as cores e o valor.</p>
+    </div>
+    <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar por categoria"></div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">As peças mudam toda semana. Tamanhos do 36 ao 50, conforme a disponibilidade de cada modelo.</p>
+  </div>
+</section>
+
+<section id="loja" class="fundo-creme">
+  <div class="wrap duas">
+    <div class="fotos-loja revela">
+      <figure><img src="img/p-dfjmrnfqhb.jpg" alt="Fachada da Eunice Reis Boutique no Boulevard Shopping" loading="lazy"></figure>
+      <figure><img src="img/p-dgfws8obmz9.jpg" alt="Look com blusa listrada em frente à árvore de Natal do shopping" loading="lazy"></figure>
+    </div>
+    <div class="revela" style="--d:120ms">
+      <span class="sobre-titulo">A loja</span>
+      <h2>Atendimento que faz <em>você se sentir em casa</em></h2>
+      <p>Multimarcas e alfaiataria, com peças escolhidas pelo acabamento e pelo caimento. Venha provar no Boulevard Shopping ou chame a equipe no WhatsApp para tirar dúvidas de tamanho.</p>
+      <div class="selos"><span>Do 36 ao 50</span><span>Multimarcas</span><span>Alfaiataria</span></div>
+      <a class="btn btn-cheio" data-contato data-msg="Olá, Eunice Reis! Vim pelo site e quero ajuda para escolher um look."><span data-rotulo>Pedir ajuda com o look</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem veste, recomenda</span>
+      <div class="nota-google"><b>5,0</b><span><span class="estrelas">★★★★★</span><br>91 avaliações no Google</span></div></div>
+    <div class="depo-grade">
+      <figure class="depo revela"><div class="estrelas">★★★★★</div><blockquote>“Amo a loja Eunice Reis! Peças exclusivas, de ótima qualidade e atendimento impecável. Sempre encontro algo que combina comigo e faz a diferença no meu guarda-roupa!”</blockquote><figcaption>Mariana<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:100ms"><div class="estrelas">★★★★★</div><blockquote>“A Eunice é muito acolhedora, nos deixam muito à vontade, moda atual, preço justo! Super recomendo!”</blockquote><figcaption>Bazzi<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:200ms"><div class="estrelas">★★★★★</div><blockquote>“Fomos recebidos com muita atenção! Deixou a gente bem à vontade, de forma bem educada. Com certeza voltaremos!”</blockquote><figcaption>Jaqueline<small>Avaliação no Google</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:1rem">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Compre e ganhe cashback para a próxima compra</strong>Parte do valor volta para você usar no seu próximo look.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Venha provar no <em>Boulevard</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Boulevard Shopping Londrina<br>Piso 2, loja 242 · Londrina/PR</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Segunda a sábado</span><span>10h às 22h</span><span>Domingo</span><span>14h às 20h</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(43) 99968-8487</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/eunicereisoficial/" target="_blank" rel="noopener">@eunicereisoficial</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=Eunice+Reis+Boutique+Boulevard+Shopping+Londrina" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da Eunice Reis Boutique" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Eunice+Reis+Boutique,+Boulevard+Shopping,+Londrina&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>Eunice Reis Boutique</strong> · Moda feminina · Londrina/PR</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes da peça">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Sua sacola">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Sua sacola</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Como prefere?</span><select data-campo="Prefiro"><option>Provar na loja</option><option>Receber em casa (combinar)</option></select></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar sacola no WhatsApp</button>
+      <p class="nota">Estoque, cores e valores são confirmados pela equipe. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Dúvida de tamanho? Fale com a gente! <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+</body>
+</html>

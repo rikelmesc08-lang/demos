@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Alexsandra Pet Shop | Banho e tosa em Uberlândia</title>
+<meta name="description" content="Alexsandra Pet Shop e Banho e Tosa, Uberlândia/MG. Banho e tosa, banho móvel, rações, medicamentos, acessórios e roupinhas.">
+<meta name="theme-color" content="#fff6f9">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+:root{--f-titulo:"Quicksand",system-ui,sans-serif;--f-texto:"Nunito",system-ui,sans-serif;--fundo:#fff6f9;--tinta:#1d2a5c;--cartao:#fff;--linha:#f5d3df;--destaque:#d63a73;--destaque-txt:#c42c64;--sobre-destaque:#fff;--topo-bg:rgba(255,246,249,.92);--raio:24px;--azul:#233a8f;--amarelo:#f7c21a;--rosa-claro:#ffe3ec}
+h1,h2,h3{font-weight:700}
+h2 em,.hero h1 em{font-style:normal;color:var(--destaque)}
+.marca{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--f-titulo);font-size:1.25rem;font-weight:700;line-height:1;color:var(--azul)}
+.marca img{width:44px;height:44px;border-radius:12px;flex:none}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding:6.5rem 0 3rem;background:radial-gradient(80% 60% at 90% 10%,var(--rosa-claro) 0%,transparent 60%),radial-gradient(60% 50% at 0% 100%,#fff1c4 0%,transparent 60%),var(--fundo);overflow:hidden}
+.hero-grade{display:grid;gap:2.5rem;align-items:center}
+@media(min-width:960px){.hero-grade{grid-template-columns:1.05fr 1fr}}
+.hero h1{font-size:clamp(2.6rem,8.8vw,5rem);line-height:1.04;color:var(--azul)}
+.hero h1 .p{display:inline-block;animation:pula .8s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes pula{from{opacity:0;transform:translateY(.6em) scale(.9)}to{opacity:1;transform:none}}
+.hero .lead{font-size:1.1rem;max-width:32rem;animation:aparece 1s .6s both}
+.hero .acoes{animation:aparece 1s .8s both}
+@keyframes aparece{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.selo-topo{display:inline-flex;align-items:center;gap:.5rem;background:var(--amarelo);color:var(--azul);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:700;margin-bottom:1.2rem}
+.mosaico-hero{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:500px;margin-inline:auto;width:100%}
+.mosaico-hero figure{margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 20px 40px -24px rgba(29,42,92,.5)}
+.mosaico-hero figure:nth-child(2){transform:translateY(2rem)}
+.mosaico-hero img{width:100%;height:100%;object-fit:cover}
+.mosaico-hero figure:nth-child(1){animation:flutua 7s ease-in-out infinite}
+.mosaico-hero figure:nth-child(2){animation:flutua2 8s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(-10px)}}
+@keyframes flutua2{0%,100%{transform:translateY(2rem)}50%{transform:translateY(calc(2rem - 10px))}}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem;max-width:30rem}
+.num{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:.9rem .6rem;text-align:center}
+.num b{display:block;font-family:var(--f-titulo);font-size:1.9rem;line-height:1;color:var(--destaque)}
+.num small{display:block;margin-top:.3rem;line-height:1.25}
+.faixa-txt{background:var(--azul);color:#fff;overflow:hidden;padding:.8rem 0;margin-top:1rem}
+.faixa-txt .faixa-trilho{gap:2rem;padding-right:2rem;animation-duration:28s}
+.faixa-txt span{font-family:var(--f-titulo);font-weight:700;font-size:1.15rem;white-space:nowrap}
+/* serviços */
+.cab-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem}
+.cab-secao p{max-width:30rem;opacity:.85;margin:0}
+.nota-cat{font-size:.875rem;opacity:.8;margin-top:1.4rem;text-align:center}
+/* loja */
+.fundo-rosa{background:var(--rosa-claro)}
+.loja-grade{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+@media(min-width:860px){.loja-grade{grid-template-columns:repeat(5,1fr)}}
+.loja-item{display:flex;flex-direction:column;gap:.6rem;background:#fff;border:1px solid var(--linha);border-radius:22px;padding:1rem;text-decoration:none;min-height:44px;transition:transform .3s,box-shadow .3s}
+.loja-item:hover{transform:translateY(-4px);box-shadow:0 16px 30px -20px rgba(29,42,92,.5)}
+.loja-item .ic{font-size:1.8rem;line-height:1}
+.loja-item b{font-family:var(--f-titulo);font-size:1.1rem}
+.loja-item small{opacity:.8}
+.loja-item .ir{margin-top:auto;font-weight:700;color:var(--destaque-txt);font-size:.9rem}
+.fotos-loja{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.2rem}
+.fotos-loja figure{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:4/5}
+.fotos-loja img{width:100%;height:100%;object-fit:cover}
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+@media(min-width:860px){.galeria{grid-template-columns:repeat(4,1fr)}}
+.galeria figure{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.galeria figure:hover img{transform:scale(1.06)}
+.nota-google{display:flex;align-items:center;gap:.8rem;margin-bottom:1.6rem}
+.nota-google b{font-family:var(--f-titulo);font-size:3rem;line-height:1;color:var(--destaque)}
+.nota-google span{font-size:.9rem}
+.estrelas{color:#f0a020}
+.mapa{border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);aspect-ratio:4/3;background:var(--linha)}
+.mapa iframe{width:100%;height:100%;border:0}
+.fab-carrinho{background:var(--destaque);color:#fff}
+</style>
+<script>
+/* ====== CONFIGURAÇÃO DO SITE (troque aqui) ====== */
+window.CONFIG = {
+  slug: "alexsandra-pet-shop-uberlandia",
+  nome: "Alexsandra Pet Shop",
+  whatsapp: "553491987245",            // confirmado: link da bio do Instagram (abre.ai/dM3y) abre o WhatsApp deste número; mesmo número do Google Maps, (34) 99198-7245
+  instagram: "alexsandrapetshop",
+  msgPadrao: "Olá, Alexsandra Pet Shop! Vim pelo site e quero agendar um horário.",
+  rodape: "Site de demonstração",      // texto do rodapé: troque só aqui
+  cashback: true,                      // CASHBACK VELTORYXA: true mostra, false esconde
+  categorias: [],
+  nomeCatalogo: "lista de serviços",
+  rotuloTamanho: "Porte do pet",
+  intencao: "quero agendar"
+};
+/* Serviços da bio do Instagram @alexsandrapetshop. Preços: consultar. */
+var PORTE = ["Pequeno", "Médio", "Grande"];
+window.PRODUTOS = [
+  {id:"banho", nome:"Banho", cat:"Serviço", preco:null, img:"img/p-dd6nnb5vaon.jpg", tamanhos:PORTE, resumo:"Sai cheiroso, limpo e penteado.", desc:"Banho com carinho e higiene. O valor depende do porte e da pelagem e é passado pelo WhatsApp."},
+  {id:"banho-tosa", nome:"Banho e tosa", cat:"Serviço", preco:null, img:"img/p-dc0u1r7ter.jpg", selo:"Mais procurado", tamanhos:PORTE, resumo:"Banho, tosa e o lacinho no final.", desc:"Banho e tosa com acabamento caprichado, laços e gravatinhas. O valor depende do porte e da pelagem."},
+  {id:"banho-movel", nome:"Banho móvel", cat:"Serviço", preco:null, img:"img/p-de9xx9spoch.jpg", tamanhos:PORTE, resumo:"Combine pelo WhatsApp.", desc:"Serviço de banho móvel. Combine pelo WhatsApp como funciona na sua região, o dia e o valor."}
+];
+</script>
+</head>
+<body>
+<a class="pular" href="#servicos">Pular para os serviços</a>
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="img/logo.jpg" alt="" width="44" height="44">Alexsandra Pet</a>
+    <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#loja">Loja</a><a href="#avaliacoes">Avaliações</a><a href="#visite">Visite</a></nav>
+    <button class="icone-btn" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap hero-grade">
+    <div>
+      <span class="selo-topo">🐾 Pet shop em Uberlândia</span>
+      <h1><span class="p">Carinho,</span> <span class="p" style="animation-delay:.12s">higiene</span> <em><span class="p" style="animation-delay:.26s">e muito</span> <span class="p" style="animation-delay:.38s">amor</span></em></h1>
+      <p class="lead">Banho e tosa, banho móvel, rações, medicamentos, acessórios e roupinhas, tudo num lugar só. Agende aqui e mande direto no WhatsApp.</p>
+      <div class="acoes"><a href="#servicos" class="btn btn-cheio">Agendar banho</a><a class="btn" data-contato><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg><span data-rotulo>Falar no WhatsApp</span></a></div>
+      <div class="numeros">
+        <div class="num revela"><b data-conta="4.7" data-dec="1">0</b><small>nota no Google</small></div>
+        <div class="num revela" style="--d:100ms"><b data-conta="325">0</b><small>avaliações</small></div>
+        <div class="num revela" style="--d:200ms"><b data-conta="6">0</b><small>dias por semana</small></div>
+      </div>
+    </div>
+    <div class="mosaico-hero" aria-hidden="true">
+      <figure><img src="img/p-dz8014pxmx.jpg" alt="" fetchpriority="high"></figure>
+      <figure><img src="img/p-df1kpsb3hb.jpg" alt=""></figure>
+    </div>
+  </div>
+</section>
+
+<div class="faixa-txt" aria-hidden="true"><div class="faixa-trilho">
+  <span>Banho e tosa</span><span>🐾</span><span>Banho móvel</span><span>🐾</span><span>Rações</span><span>🐾</span><span>Medicamentos</span><span>🐾</span><span>Acessórios</span><span>🐾</span><span>Roupinhas</span><span>🐾</span>
+  <span>Banho e tosa</span><span>🐾</span><span>Banho móvel</span><span>🐾</span><span>Rações</span><span>🐾</span><span>Medicamentos</span><span>🐾</span><span>Acessórios</span><span>🐾</span><span>Roupinhas</span><span>🐾</span>
+</div></div>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="cab-secao revela">
+      <div><span class="sobre-titulo">Serviços</span><h2>Dia de <em>banho</em> por aqui</h2></div>
+      <p>Toque no serviço, escolha o porte e adicione ao agendamento. No fim, diga o nome do pet, o dia e o período.</p>
+    </div>
+    <div class="grade" id="grade"></div>
+    <p class="nota-cat">Valores conforme o porte e a pelagem, passados pelo WhatsApp. O horário é confirmado pela equipe.</p>
+  </div>
+</section>
+
+<section id="loja" class="fundo-rosa">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">Nossa loja</span><h2>Tudo para o seu <em>pet</em></h2></div><p>Pergunte pelo WhatsApp se temos o que você procura. A equipe responde com a disponibilidade e o valor.</p></div>
+    <div class="loja-grade">
+      <a class="loja-item revela" data-contato data-msg="Olá, Alexsandra Pet Shop! Vim pelo site e quero saber de rações."><span class="ic">🦴</span><b>Rações</b><small>Pergunte pela marca</small><span class="ir">Perguntar →</span></a>
+      <a class="loja-item revela" style="--d:70ms" data-contato data-msg="Olá, Alexsandra Pet Shop! Vim pelo site e quero saber de medicamentos."><span class="ic">💊</span><b>Medicamentos</b><small>Pergunte pelo nome</small><span class="ir">Perguntar →</span></a>
+      <a class="loja-item revela" style="--d:140ms" data-contato data-msg="Olá, Alexsandra Pet Shop! Vim pelo site e quero saber de acessórios."><span class="ic">🎀</span><b>Acessórios</b><small>Laços, gravatinhas e mais</small><span class="ir">Perguntar →</span></a>
+      <a class="loja-item revela" style="--d:210ms" data-contato data-msg="Olá, Alexsandra Pet Shop! Vim pelo site e quero saber de roupinhas."><span class="ic">🧥</span><b>Roupinhas</b><small>Para os dias frios</small><span class="ir">Perguntar →</span></a>
+      <a class="loja-item revela" style="--d:280ms" data-contato data-msg="Olá, Alexsandra Pet Shop! Vim pelo site e quero saber de caminhas."><span class="ic">🛏️</span><b>Caminhas</b><small>Conforto para o seu pet</small><span class="ir">Perguntar →</span></a>
+    </div>
+    <div class="fotos-loja">
+      <figure class="revela"><img src="img/p-dymdfrmjhad.jpg" alt="Caminha rosa na loja" loading="lazy"></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/p-dypfaliban.jpg" alt="Roupinhas para cães na loja" loading="lazy"></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/p-dzxylapuhgq.jpg" alt="Spitz numa caminha azul da loja" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="clientes">
+  <div class="wrap">
+    <div class="cab-secao revela"><div><span class="sobre-titulo">Peludinhos</span><h2>Saiu daqui <em>lindo</em></h2></div></div>
+    <div class="galeria">
+      <figure class="revela"><img src="img/p-dd6nnb5vaon.jpg" alt="Spitz branco com gravata roxa" loading="lazy"></figure>
+      <figure class="revela" style="--d:80ms"><img src="img/p-dc0va1phlr.jpg" alt="Spitz com gravata e bandana amarela" loading="lazy"></figure>
+      <figure class="revela" style="--d:160ms"><img src="img/p-dc0u1r7ter.jpg" alt="Shih tzu com laço rosa" loading="lazy"></figure>
+      <figure class="revela" style="--d:240ms"><img src="img/p-dfavuxum4a4.jpg" alt="Enfeite de Natal com foto de pets" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="fundo-rosa">
+  <div class="wrap">
+    <div class="revela"><span class="sobre-titulo">Quem confia, volta</span>
+      <div class="nota-google"><b>4,7</b><span><span class="estrelas">★★★★★</span><br>325 avaliações no Google</span></div></div>
+    <div class="depo-grade">
+      <figure class="depo revela"><div class="estrelas">★★★★★</div><blockquote>“Excelente atendimento. Sou cliente há anos e sempre fico satisfeita com o carinho que meus cachorrinhos recebem.”</blockquote><figcaption>Lara<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:100ms"><div class="estrelas">★★★★★</div><blockquote>“Saem super cheirosos e bem limpos e penteados. Impecável o atendimento desde a recepção. Pode confiar no trabalho e cuidado dos seus pets.”</blockquote><figcaption>Margarida<small>Avaliação no Google</small></figcaption></figure>
+      <figure class="depo revela" style="--d:200ms"><div class="estrelas">★★★★★</div><blockquote>“Minhas crianças frequentam já mais de 3 anos e o carinho é sempre com todos.”</blockquote><figcaption>Cirlene<small>Avaliação no Google</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CASHBACK VELTORYXA: início (liga/desliga em CONFIG.cashback) -->
+<section class="cashback" data-cashback hidden style="padding-top:3rem">
+  <div class="wrap"><div class="cashback-caixa revela"><span class="icone">%</span><div><strong>Compre e ganhe cashback para a próxima compra</strong>Parte do valor volta para você usar no próximo banho ou na loja.</div></div></div>
+</section>
+<!-- CASHBACK VELTORYXA: fim -->
+
+<section id="visite">
+  <div class="wrap visite-grade">
+    <div class="revela">
+      <span class="sobre-titulo">Visite</span>
+      <h2>Venha nos <em>visitar</em></h2>
+      <ul class="info-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div>Av. Brasil, 1737<br>Nossa Sra. Aparecida, Uberlândia/MG · 38400-712</div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div class="horario"><span>Segunda a sexta</span><span>8h às 18h</span><span>Sábado</span><span>8h às 14h</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div>WhatsApp <a data-contato><span>(34) 99198-7245</span></a></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><a href="https://www.instagram.com/alexsandrapetshop/" target="_blank" rel="noopener">@alexsandrapetshop</a></div></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-cheio" href="https://www.google.com/maps/search/?api=1&query=Alexsandra+Pet+Shop+Av.+Brasil+1737+Uberl%C3%A2ndia" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn" data-contato><span data-rotulo>Falar no WhatsApp</span></a>
+      </div>
+    </div>
+    <div class="mapa revela"><iframe title="Mapa da Alexsandra Pet Shop" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Alexsandra+Pet+Shop,+Av.+Brasil,+1737,+Uberl%C3%A2ndia&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p><strong>Alexsandra Pet Shop e Banho e Tosa</strong> · Uberlândia/MG</p>
+    <span class="selo-demo" data-rodape></span>
+  </div>
+</footer>
+
+<div class="painel folha" id="folha" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalhes do serviço">
+  <div class="veu" data-fechar></div>
+  <div class="caixa"><button class="fechar" data-fechar aria-label="Fechar">×</button><div id="folha-corpo"></div></div>
+</div>
+
+<div class="painel gaveta" id="carrinho" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Seu agendamento">
+  <div class="veu" data-fechar></div>
+  <div class="caixa">
+    <div class="gaveta-topo"><h2>Seu agendamento</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
+    <div id="itens"></div>
+    <form class="gaveta-pe" id="form-pedido">
+      <div class="total-linha"><span>Total</span><span id="total">R$ 0,00</span></div>
+      <label class="campo"><span>Seu nome</span><input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></label>
+      <label class="campo"><span>Nome do pet</span><input data-campo="Pet" placeholder="Ex.: Thor"></label>
+      <label class="campo"><span>Dia</span><input type="date" data-campo="Dia"></label>
+      <label class="campo"><span>Período</span><select data-campo="Período"><option>Manhã</option><option>Tarde</option></select></label>
+      <button class="btn btn-cheio largo" id="finalizar" disabled>Enviar agendamento no WhatsApp</button>
+      <p class="nota">O horário e o valor são confirmados pela equipe. Você revisa a mensagem antes de enviar.</p>
+    </form>
+  </div>
+</div>
+
+<div class="flutuantes">
+  <div class="balao" role="status">Bora agendar o banho? Fale com a gente! <button aria-label="Fechar aviso">×</button></div>
+  <button class="fab fab-carrinho" data-carrinho aria-label="Abrir agendamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="bolinha" data-contagem hidden>0</span></button>
+  <a class="fab fab-whats" data-contato aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.1.2.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .7-.2 1.3Z"/></svg></a>
+</div>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js?v=2"></script>
+<script>
+(function () {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return; io.unobserve(en.target);
+      var el = en.target, alvo = parseFloat(el.getAttribute("data-conta")), dec = +el.getAttribute("data-dec") || 0, t0 = null;
+      var fmt = function (v) { return v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }); };
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = fmt(alvo); return; }
+      (function passo(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400); el.textContent = fmt(alvo * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(passo); })(performance.now());
+    });
+  });
+  document.querySelectorAll("[data-conta]").forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
