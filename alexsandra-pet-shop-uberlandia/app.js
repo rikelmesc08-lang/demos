@@ -28,6 +28,10 @@
     a.target = "_blank"; a.rel = "noopener";
   }); }
   $$("[data-so-sem-whats]").forEach(function (el) { el.hidden = !!C.whatsapp; });
+  /* refaz o link na hora do toque, para pegar campos preenchidos sem evento de digitação */
+  ["pointerdown", "focusin", "click"].forEach(function (ev) {
+    document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest("[data-contato]")) contatos(); }, true);
+  });
 
   /* ---------- catálogo ---------- */
   var grade = $("#grade");
@@ -161,7 +165,10 @@
 
   function mensagem() {
     var tt = totais(), nome = ($("#nome") || {}).value || "";
-    var L = ["Olá, " + C.nome + "! Vim pelo site e " + (C.intencao || "quero fazer este pedido") + ":", ""];
+    var L = ["Olá, " + C.nome + "! Vim pelo site e " + (C.intencao || "quero fazer este pedido") + ":"];
+    /* campos com data-topo (ex.: nome do pet) entram logo no começo da mensagem */
+    $$("[data-campo][data-topo]").forEach(function (c) { if (c.value.trim()) L.push(c.getAttribute("data-campo") + ": " + c.value.trim()); });
+    L.push("");
     itens.forEach(function (i, k) {
       L.push((k + 1) + ") " + (i.cat ? i.cat + ": " : "") + i.nome);
       if (detalhe(i)) L.push("   " + detalhe(i));
@@ -169,7 +176,7 @@
     });
     L.push("");
     L.push("Total: " + (tt.t > 0 ? brl(tt.t) : "a consultar") + (tt.consultar && tt.t > 0 ? " + " + tt.consultar + (tt.consultar > 1 ? " itens" : " item") + " a consultar" : ""));
-    $$("[data-campo]").forEach(function (c) {
+    $$("[data-campo]:not([data-topo])").forEach(function (c) {
       var v = c.value;
       if (v && c.type === "date") v = v.split("-").reverse().join("/");
       if (v) L.push(c.getAttribute("data-campo") + ": " + v);
