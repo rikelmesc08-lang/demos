@@ -21,7 +21,7 @@ section{padding:clamp(4rem,10vw,7rem) 0}
 :focus-visible{outline:2px solid var(--destaque);outline-offset:3px}
 
 /* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.95em 1.6em;border-radius:999px;font:600 .95rem/1 var(--f-texto);text-decoration:none;border:1.5px solid currentColor;cursor:pointer;transition:transform .25s,background .25s,color .25s,box-shadow .25s;background:transparent;color:inherit}
+.btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:.55em;padding:.95em 1.6em;border-radius:999px;font:600 .95rem/1 var(--f-texto);text-decoration:none;border:1.5px solid currentColor;cursor:pointer;transition:transform .25s,background .25s,color .25s,box-shadow .25s;background:transparent;color:inherit}
 .btn:hover{transform:translateY(-2px)}
 .btn-cheio{background:var(--destaque);border-color:var(--destaque);color:var(--sobre-destaque)}
 .btn-cheio:hover{box-shadow:0 10px 26px -10px var(--destaque)}
